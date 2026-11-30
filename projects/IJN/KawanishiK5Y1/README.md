@@ -6,11 +6,11 @@ Experimenting with tensegrity model mounting, using as a subject the ARII 1:72 K
 
 ## Notes
 
-Was it just me that noticed [Tensegrity sculptures](https://en.wikipedia.org/wiki/Tensegrity) become a thing in 2020 all over tiktok and the socials? The concept is nothing new - a structural principle involving isolated components under compression inside a network of continuous tension. In its most drammatic form, it can make structures appear to float:
+Was it just me that noticed [Tensegrity sculptures](https://en.wikipedia.org/wiki/Tensegrity) become a thing in 2020 all over tiktok and the socials? The concept is nothing new - a structural principle involving isolated components under compression inside a network of continuous tension. In its most dramatic form, it can make structures appear to float:
 
 [![tensegrity008](./assets/tensegrity008.jpg?raw=true)](http://www.tensegriteit.nl/e-xmodule.html)
 
-This model build started as an idle thought experiment. Could tensgrity principles be used to mount a model plane apparently "in flight"?
+This model build started as an idle thought experiment. Could tensegrity principles be used to mount a model plane apparently "in flight"?
 
 Turns out the answer is yes! It is however highly dependent on the aircraft geometry.
 Besides being an interesting subject, the Kawanishi K5Y1 works well given
@@ -34,6 +34,8 @@ there is a full size replica in the
 
 I found the [ARII 1:72 Willow kit](https://www.scalemates.com/kits/arii-7-kawanishi-k5y1-type-93-willow--157804)
 in the racks of a local hobby store [Hobby Point](https://goo.gl/maps/9nDDGqUz8kTB9upKA)
+
+[![box-art](./assets/53007-600-box-art.jpg?raw=true)](https://www.scalemates.com/kits/arii-7-kawanishi-k5y1-type-93-willow--157804)
 
 It is a pretty old kit (1995) molded in brittle orange plastic with quite a bit of flash. Details are not great and fit is so-so.
 But it is an interesting subject!
@@ -59,9 +61,9 @@ Training Scheme
 
 Alternative Scheme:
 
-| Color        | Recommended | Equivalent |
-|--------------|-------------|------|
-| IJN Green    | H59   | 70.897 Bronze Green |
+| Color        | Recommended | Equivalent          |
+|--------------|-------------|---------------------|
+| IJN Green    | H59         | 70.897 Bronze Green |
 
 Pilot
 
@@ -118,9 +120,18 @@ At home on a bookshelf:
 ## Credits and References
 
 * [this project on scalemates](https://www.scalemates.com/profiles/mate.php?id=74137&p=projects&project=105414)
-* Kawanishi K5Y1 Type 93 'Willow'
+* Japanese Navy Trainer Kawanishi K5Y1 Type 93 (Willow) ARII 53007-600 1:72
     * [on scalemates](https://www.scalemates.com/kits/arii-7-kawanishi-k5y1-type-93-willow--157804)
+    * [instructions](./assets/53007-600-instructions.pdf)
+    * Purchased from Hobby Point for S$12.00 (Mar-2021).
 
 ### Research References
 
-* [Yokosuka K5Y](https://en.wikipedia.org/wiki/Yokosuka_K5Y)
+* <https://en.wikipedia.org/wiki/Yokosuka_K5Y>
+* <http://arawasi-wildeagles.blogspot.com/2021/03/kawanishiyokosuka-k5y1-akatonbo-willow.html>
+
+#### 実物大「赤とんぼ」完成　水戸の看板会社　コロナ、水害、困難越え
+
+YouTube by 茨城新聞動画ニュース
+
+[![clip](https://img.youtube.com/vi/rC79uFYIRC4/0.jpg)](https://www.youtube.com/watch?v=rC79uFYIRC4)

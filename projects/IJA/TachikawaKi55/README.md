@@ -18,6 +18,8 @@ Just a bag of parts, and a yellowed set of instructions and decals.
 It is a
 [Fujimi kit tooled in 1983](https://www.scalemates.com/kits/fujimi-7a-a1-tachikawa-ki-55--172648).
 
+[![box-art](./assets/7A-A1-box-art.jpg?raw=true)](https://www.scalemates.com/kits/fujimi-7a-a1-tachikawa-ki-55--172648)
+
 ![kit_parts](./assets/kit_parts.jpg?raw=true)
 
 The decals were pretty ancient and I wasn't sure if they would be usable. Turns out the answer was "just".
@@ -28,12 +30,12 @@ The decals were pretty ancient and I wasn't sure if they would be usable. Turns 
 
 The main paints used:
 
-| Feature         | Color                | Recommended | Paint Used |
-|-----------------|----------------------|-------------|------------|
-| cockpit interior | Navy Blue           | H-54        | 70.899 Dark Prussian Blue       |
-| cowling, wheel shrouds | Cocoa Brown   | H-17        | 70.872 Chocolate Brown          |
-| fuselage        | Orange Yellow        | H-24 + H-3  | H-14 with matt yellow undercoat |
-| prop            | Silver               | H-8         | 77.701 Aluminium                |
+| Feature                                | Color                | Recommended | Paint Used                      |
+|----------------------------------------|----------------------|-------------|---------------------------------|
+| cockpit interior                       | Navy Blue            | H-54        | 70.899 Dark Prussian Blue       |
+| cowling, wheel shrouds                 | Cocoa Brown          | H-17        | 70.872 Chocolate Brown          |
+| fuselage                               | Orange Yellow        | H-24 + H-3  | H-14 with matt yellow undercoat |
+| prop                                   | Silver               | H-8         | 77.701 Aluminium                |
 
 ### The Build
 
@@ -66,8 +68,18 @@ The final gallery shots - no special finishing or base for this one (yet).
 * [this project on scalemates](https://www.scalemates.com/profiles/mate.php?id=74137&p=projects&project=126400)
 * Tachikawa Ki-55 Fujimi No. 7A-A1 1:72
     * [on scalemates](https://www.scalemates.com/kits/fujimi-7a-a1-tachikawa-ki-55--172648)
+    * [instructions](./assets/7A-A1-instructions.pdf)
+    * Purchased from Kits for Kids for S$5.00 (Jun-2022).
 
 ### Research References
 
 * [Tachikawa Ki-55](https://en.wikipedia.org/wiki/Tachikawa_Ki-55) - wikipedia
 * [Tachikawa Aircraft Company 立川飛行機株式会社](https://en.wikipedia.org/wiki/Tachikawa_Aircraft_Company)
+
+#### Reference Images
+
+[![Tachikawa_Ki-55](references/Tachikawa_Ki-55.jpg)](https://upload.wikimedia.org/wikipedia/commons/f/fa/Tachikawa_Ki-55.jpg)
+
+[![Tachikawa_Ki-55_3-view_line_drawing](references/Tachikawa_Ki-55_3-view_line_drawing.jpg)](https://en.wikipedia.org/wiki/File:Tachikawa_Ki-55_3-view.png)
+
+[![RTAF_Tachikawa_Ki-36](references/RTAF_Tachikawa_Ki-36.jpg)](https://upload.wikimedia.org/wikipedia/commons/c/c8/RTAF_Tachikawa_Ki-36.jpg)

@@ -12,6 +12,13 @@ The Ki-100 entered combat in March 1945. It was developed from the Ki-61 but wit
 
 Ki-100-I-Otsu: improved canopy and cut down rear fuselage. 118 built.
 
+### The Kit
+
+Ki-100-I Type 5 Fighter Model 1 Otsu Aoshima No. 065709 1:72
+is the 2023 boxing of the 2013 tool.
+
+[![box-art](./assets/065709-box-art.jpg?raw=true)](https://www.scalemates.com/kits/aoshima-065709-ki-100-i-type-5-fighter-model-1-otsu--1469598)
+
 ### Paint Scheme
 
 | Feature               | Color                | Recommended | Paint Used |
@@ -63,6 +70,8 @@ Ki-100-I-Otsu: improved canopy and cut down rear fuselage. 118 built.
 * [this project on scalemates](https://www.scalemates.com/profiles/mate.php?id=74137&p=projects&project=158874)
 * Ki-100-I Type 5 Fighter Model 1 Otsu Aoshima No. 065709 1:72
     * [on scalemates](https://www.scalemates.com/kits/aoshima-065709-ki-100-i-type-5-fighter-model-1-otsu--1469598)
+    * [instructions](./assets/065709-instructions.pdf)
+    * Purchased from Yodobashi Akihabara for ¥2,000 (Sep-2023).
 
 ### Research References
 
