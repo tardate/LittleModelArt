@@ -19,7 +19,7 @@ includes 2 planes and 5 schemes.
 
 See [instructions](./assets/PDR2-instructions.pdf)
 
-![box-art](./assets/PDR2-kit-box.jpg?raw=true)
+![box-art](./assets/PDR2-box-art.jpg?raw=true)
 
 ### Paint Scheme
 
@@ -98,6 +98,7 @@ The Kawanishi N1K2-J Prototype flying over Yokosuka 1944.
 * Shiden-Kai N1K2-J "George" Late Type 2 Planes included Platz No. PDR-2 1:144
     * [on scalemates](https://www.scalemates.com/kits/platz-pdr-2-shiden-kai-n1k2-j-george-late-type--1187706)
     * [instructions](./assets/PDR2-instructions.pdf)
+    * Purchased from Yodobashi Shinjuku for ¥1,391 (Dec-2022).
 * Diorama Human Soldier Yamada Kagaku No.3279 1:150
     * [on scalemates](https://www.scalemates.com/kits/yamada-kagaku-3279-diorama-human-soldier--1690457)
     * <https://www.yamadakagaku.co.jp/pages/103>
