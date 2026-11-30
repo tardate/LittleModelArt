@@ -23,11 +23,11 @@ is the 1995 re-boxing of the 1984 tooling.
 
 To the extent I kept track of this...
 
-| Feature         | Color    | Recommended | Paint Used |
-|-----------------|----------|-------------|------------|
-| upper           | beige    | | 70.917 Beige |
-| lower           | green    | | 70.885 Pastel Green |
-| seat            | brown    | | 70.846 Mahogany Brown + 70.889 Olive Brown 4:1 |
+| Feature         | Color    | Recommended | Paint Used                                     |
+|-----------------|----------|-------------|------------------------------------------------|
+| upper           | beige    |             | 70.917 Beige                                   |
+| lower           | green    |             | 70.885 Pastel Green                            |
+| seat            | brown    |             | 70.846 Mahogany Brown + 70.889 Olive Brown 4:1 |
 
 ### Build Log
 
