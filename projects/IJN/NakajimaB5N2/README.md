@@ -21,7 +21,14 @@ The B5N was designed by a team led by Katsuji Nakamura in response to a 1935 spe
 The first prototype flew in January 1937.
 It was  ordered into production with the full designation Type 97 Carrier Attack Bomber 九七式艦上攻撃機.
 
-![B5N_schematic](./assets/B5N_schematic.jpg?raw=true)
+![B5N_schematic](./references/B5N_schematic.jpg?raw=true)
+
+### The Kit
+
+Nakajima B5N2 Kate Airfix Club Limited Edition, No. A73012, 1:72
+is the 2020 club member boxing of the 2015 tooling.
+
+[![box-art](./assets/A73012-box-art.jpg?raw=true)](https://www.scalemates.com/kits/airfix-a73012-nakajima-b5n2-kate--1293106)
 
 ### Marking Options and Paint Details
 
@@ -35,19 +42,19 @@ There are four schemes offered in the kit:
 While the Surrender markings and Technical Air Intelligence Centre schemes are very unusual, I went straight for a traditional
 scheme for 553rd Kokutai, April-October 1944. Main paints used:
 
-| Feature                             | Color            | Recommended | Paint Used |
-|-------------------------------------|------------------|-------------|------------|
-| tires                               | Black            | Humbrol 33  | Vallejo Model Color 70.950 Black           |
-| n/a (other payloads)                | Pale Grey        | Humbrol 40  | Vallejo Model Color 70.991 Dark Sea Grey   |
-| torpedo body, under-carriage struts | Aluminium        | Humbrol 56  | Vallejo Model Color 70.864 Natural Steel   |
-| machine gun, cowling                | Coal Black       | Humbrol 85  | Vallejo Model Color 70.855 Black Glaze     |
+| Feature                             | Color            | Recommended | Paint Used                                                               |
+|-------------------------------------|------------------|-------------|--------------------------------------------------------------------------|
+| tires                               | Black            | Humbrol 33  | Vallejo Model Color 70.950 Black                                         |
+| n/a (other payloads)                | Pale Grey        | Humbrol 40  | Vallejo Model Color 70.991 Dark Sea Grey                                 |
+| torpedo body, under-carriage struts | Aluminium        | Humbrol 56  | Vallejo Model Color 70.864 Natural Steel                                 |
+| machine gun, cowling                | Coal Black       | Humbrol 85  | Vallejo Model Color 70.855 Black Glaze                                   |
 | propeller, forward cowling          | Chocolate        | Humbrol 98  | Vallejo Model Color 70.872 Chocolate Brown + 70.870 Medium Sea Grey ~6:1 |
-| torpedo tip                         | Radome Tan       | Humbrol 148 | Vallejo Model Color 70.917 Beige           |
-| lower body                          | Hemp             | Humbrol 168 | Humbrol 168                                |
-| upper body                          | Satin Dark Green | Humbrol 195 | Vallejo Model Color 70.975 Military Green  |
-| Cockpit gas bottles                 | White            | Humbrol 34  |   |
-| Cockpit equipment                   | Dark Green       | Humbrol 149 |   |
-| Cockpit floor                       | Forest Green     | Humbrol 150 | Humbrol 78  |
+| torpedo tip                         | Radome Tan       | Humbrol 148 | Vallejo Model Color 70.917 Beige                                         |
+| lower body                          | Hemp             | Humbrol 168 | Humbrol 168                                                              |
+| upper body                          | Satin Dark Green | Humbrol 195 | Vallejo Model Color 70.975 Military Green                                |
+| Cockpit gas bottles                 | White            | Humbrol 34  |                                                                          |
+| Cockpit equipment                   | Dark Green       | Humbrol 149 |                                                                          |
+| Cockpit floor                       | Forest Green     | Humbrol 150 | Humbrol 78                                                               |
 
 ### Construction Log
 
@@ -98,6 +105,8 @@ An interesting subject and well engineered kit. Very well detailed by Airfix sta
 * [this project on scalemates](https://www.scalemates.com/profiles/mate.php?id=74137&p=projects&project=124012)
 * Nakajima B5N2 Kate Airfix Club Limited Edition, No. A73012, 1:72
     * [on scalemates](https://www.scalemates.com/kits/airfix-a73012-nakajima-b5n2-kate--1293106)
+    * [instructions](./assets/A73012-instructions.pdf)
+    * Purchased from Airfix for £33.33 (Jun-2020).
 
 ### Research References
 
