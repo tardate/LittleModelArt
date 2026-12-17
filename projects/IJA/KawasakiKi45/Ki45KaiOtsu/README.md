@@ -47,10 +47,11 @@ The tooling comes from 1995, and Hasegawa have been re-releasing every few years
 To crew the aircraft, I've used two 3d resin printed figures from
 [1/72 Scale Model Japanese Cockpit Pilot Figures - Frontline Collection Store](https://www.aliexpress.com/item/1005006220262721.html)
 
-| Feature               | Paint Used      |
-|-----------------------|-----------------|
-| uniform               | 70.923 + 70.921 |
-| boots and headgear    | Ammo F-552      |
+| Feature               |  Paint Used                                           |
+|-----------------------|-------------------------------------------------------|
+| uniform               | 70.923 Japanese Uniform WWII, 70.921 English Uniform  |
+| boots and headgear    | Ammo F-552 Red Leather                                |
+| skin                  | Ammo F-550 Warm Skin Tone, plus shades                |
 
 ### Build Log
 
@@ -124,7 +125,7 @@ It's now added to my wall of flight..
     * [on scalemates](https://www.scalemates.com/kits/dead-design-models-vm72004-ki-45-kai-ko-hei-toryu-canopy-mask--1173407)
     * Purchased from DEAD Design Models for €6.92 (Apr-2024).
 * Japanese pilots seated in cockpit 1:72
-    * ["1/48 1/72 Scale Model Janpanese Cockpit Pilot 6 Soldier Figures Unpainted Resin Doll Military Miniature Soldiers Collection" (aliexpress seller listing)](https://www.aliexpress.com/item/1005006220262721.html)
+    * ["1/48 1/72 Scale Model Japanese Cockpit Pilot 6 Soldier Figures Unpainted Resin Doll Military Miniature Soldiers Collection" (aliexpress seller listing)](https://www.aliexpress.com/item/1005006220262721.html)
     * Purchased set of 6 from Frontline Collection Store for SG$16.43 (Sep-2024).
 
 ### Research References
