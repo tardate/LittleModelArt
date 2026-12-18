@@ -17,14 +17,17 @@ I'll keep this page updated as I get to visit again.
 Stores covered so far:
 
 * Hobby Base Yellow Submarine (イエローサブマリン秋葉原本店★ミント) [(map)](https://maps.app.goo.gl/FaotHUwSqdSYQCEe9)
+* Hobby Shop Sunny [(map)](https://maps.app.goo.gl/QJkibXqeLK4LaSc59)
 * Joshin ōji [(map)](https://maps.app.goo.gl/qTrUFNYhpzNzjVFQ7)
 * Leonardo レオナルド LG [(map)](https://maps.app.goo.gl/doggiAeGHoNbsRdWA)
 * Leonardo レオナルド LG 2 [(map)](https://maps.app.goo.gl/epCyUSCJ6Rq5QRVQ6)
 * Leonardo レオナルド ET [(map)](https://maps.app.goo.gl/zno9LJZfB6srvGj2A)
 * Surugaya Akihabara Plastic model Hall (駿河屋 秋葉原プラモデル館) [(map)](https://maps.app.goo.gl/nk46VQiiE7XfvcVf7)
+* TAMIYA MODELERS STORE タミヤモデラーズストア [(map)](https://maps.app.goo.gl/qpMfiYNEHXkkjDo66)
 * Tamiya Plamodel Factory Shimbashi [(map)](https://maps.app.goo.gl/fcrvZnkwigfwXry69)
 * TamTam Hobby Shop Akihabara (ホビーショップ タムタム 秋葉原店) [(map)](https://maps.app.goo.gl/p4TN4LKgZkPQawz38)
 * Volks Akihabara Hobby Paradise 2 [(map)](https://maps.app.goo.gl/J2nAG5kitN1tRSQY6)
+* YAMADA Denki LABI1 Ikebukuro (ヤマダデンキ LABI 池袋本店) [(map)](https://maps.app.goo.gl/ukDP3Y1BEdPQDWMe6)
 * YAMADA Denki LABI Shibuya (ヤマダデンキ LABI 渋谷店) [(map)](https://maps.app.goo.gl/b3csASYb5dTawWFy9)
 * YAMADA Denki LABI Shinjuku Nishiguchi (ヤマダデンキ LABI新宿西口館) [(map)](https://maps.app.goo.gl/oKXEpBUt9x1sKuNq8)
 * YFS (ミニチュア人形のYFS) [(map)](https://maps.app.goo.gl/domj4GE8NKSXL8UR7)
@@ -44,12 +47,12 @@ The change is apparently mainly intended to
 
 ### Yodobashi Akiba (ヨドバシカメラ マルチメディアAKIBA)
 
-* Last visited: June 2025
+* Last visited: Dec 2026
 * Tax free? Yes
 
 I'll start with probably the most well-known: [Yodobashi Akiba](https://maps.app.goo.gl/335kKbCGzQBC63eX7) ... famous for also selling all manner of electronics ... and luggage, just in case😆
 
-In the past I've always found it to have very good pricing, but this time (Dec 2024) the prices are all over the shop. Some great deals, especially on smaller kits (e.g ¥680 ex tax for the Tamiya IJN Auxiliary Vessels 31519 1:700) but many were as expensive as anywhere else and not really bargains compared to online sellers. So, basically pays to know the price point of kits when shopping here and don't just assume everything is a bargain.
+In the past I've always found it to have very good pricing, but in more recent times (Dec 2024, Dec 2026) the prices are all over the shop. Some great deals, especially on smaller kits (e.g ¥680 ex tax for the Tamiya IJN Auxiliary Vessels 31519 1:700) but many were as expensive as anywhere else and not really bargains compared to online sellers. So, basically pays to know the price point of kits when shopping here and don't just assume everything is a bargain.
 
 As to selection: good range of current kits, lots of tools. The plastic model section of the store would put most around the world to shame, but it's just a small corner of a huge electronics/gaming wonderland (and didn't even get mentioned in their 80+ page toys & games catalog that I picked up at the entrance!)
 
@@ -101,14 +104,14 @@ To the north end of Akihabara, around Suehirochō Station, is what I think of as
 
 #### Leonardo LG 2
 
-* Last visited: Dec 2024
+* Last visited: Dec 2024 (closed as of Dec-2026)
 * Tax free? No
 
 I usually start at [Leonardo レオナルド LG 2](https://maps.app.goo.gl/epCyUSCJ6Rq5QRVQ6) after alighting at Suehirochō Station.
 
 It is good for 1:144 planes, more recent afv, ship, and plane kits. I didn't buy anything here this time but there was lots that tempted me. Prices tend to be similar to original RRP or a little higher, so this is mainly a good place to pickup recent but out-of-production kits that you really need.
 
-Apparently this store may now be closed. I will check again in Dec-2026.
+When I was in the area again in Dec-2026, I confirmed the store is closed and the building is under renovation.
 
 ![front_20241214_150444](./assets/leonardo_lg2/front_20241214_150444.jpg)
 
@@ -126,7 +129,7 @@ Apparently this store may now be closed. I will check again in Dec-2026.
 
 #### Leonardo LG
 
-* Last visited: Jun 2025
+* Last visited: Jun 2026
 * Tax free? No
 
 Next is usually a short walk over to [Leonardo レオナルド LG](https://maps.app.goo.gl/doggiAeGHoNbsRdWA) (they are related)
@@ -151,7 +154,7 @@ This one has a larger stock, but generally the older/rarer releases. Don't expec
 
 #### Leonardo ET
 
-* Last visited: Dec 2024
+* Last visited: Dec 2026
 * Tax free? No
 
 Finally a walk back via [Leonardo レオナルド ET](https://maps.app.goo.gl/zno9LJZfB6srvGj2A) (I think actually not related any longer, was a split some time back iirc)
@@ -192,7 +195,7 @@ Although mainly figure related, it has a great tools and materials section.
 
 ### Tamiya Plamodel Factory Shimbashi
 
-* Last visited: Dec 2024
+* Last visited: Dec 2026
 * Tax free? (I don't think so - need to check again)
 
 Shimbashi is a great place to stay in Tokyo, and just so happens this is where the
@@ -215,7 +218,7 @@ is located. This store is the main Tamiya showroom in Tokyo. Newly renovated in 
 
 ![tools_20241209_123945](./assets/tamiya_plamodel_factory/tools_20241209_123945.jpg)
 
-Special Christmas releases on display:
+Special Christmas releases on display (Dec 2024):
 
 ![xmas_20241209_123232](./assets/tamiya_plamodel_factory/xmas_20241209_123232.jpg)
 
@@ -225,14 +228,34 @@ The new cafe..
 
 ![cafe_20241209_121119](./assets/tamiya_plamodel_factory/cafe_20241209_121119.jpg)
 
+In Dec 2026, we have a Nissan Fairlady 240ZG on display:
+
+![20261216_111718](assets/tamiya_plamodel_factory/20261216_111718.jpg)
+
+### TAMIYA MODELERS STORE タミヤモデラーズストア
+
+* Last visited: Dec 2026
+* Tax free? (I don't think so - need to check again)
+
+Newly opened diagonally opposite the Tamiya Plamodel Factory Shimbashi.
+This store mainly stocks decals, spares, and 4WD parts.
+
+![20261216_113128](assets/tamiya_modellers_store/20261216_113128.jpg)
+![20261216_113419](assets/tamiya_modellers_store/20261216_113419.jpg)
+
 ### Joshin ōji
 
-* Last visited: May 2025
+* Last visited: Dec 2026
 * Tax free? Yes
 
 [Joshin ōji](https://maps.app.goo.gl/qTrUFNYhpzNzjVFQ7) is well worth the short train trip out of central Tokyo.
-It's a modelling mega mart! Truly huge range of products, with most prices being some of the best around.
+It's a modelling mega mart!
 Mainly Japanese manufacturers represented, with some imports.
+
+Truly huge range of products, with most prices being some of the best around (May 2025).
+
+When I visited again in Dec 2026 I was disappointed to find that while the range is still better than most, the prices were nothing special.
+If I could find it at both stores, Yodobashi Akiba usually had a better price.
 
 ![front](./assets/joshin_oji/front.jpg)
 
@@ -266,13 +289,26 @@ Mainly Japanese manufacturers represented, with some imports.
 
 Yamada Denki LABI is similar to Yodobashi - a large electronics and entertainment retail complex, but also with a plastic models department. Key point with LABI is that their range is relatively small and just covers current product ranges, but if they have it, it will likely be at the cheapest price of all retailers.
 
+#### YAMADA Denki LABI1 Ikebukuro (ヤマダデンキ LABI 池袋本店)
+
+* Last visited: Dec 2026
+* Tax free? Yes
+
+I think the biggest range of plastic kits that I've seen at any of the YAMADA Denki LABI stores. And great prices.
+
+![20261208_125358](assets/labi_ikebukuro/20261208_125358.jpg)
+![20261208_125808](assets/labi_ikebukuro/20261208_125808.jpg)
+![20261208_130809](assets/labi_ikebukuro/20261208_130809.jpg)
+![20261208_131705](assets/labi_ikebukuro/20261208_131705.jpg)
+![20261208_131930](assets/labi_ikebukuro/20261208_131930.jpg)
+
 #### YAMADA Denki LABI Shibuya (ヤマダデンキ LABI 渋谷店)
 
 * Last visited: Dec 2024
 * Tax free? Yes
 
 Their [Shibuya store](https://maps.app.goo.gl/b3csASYb5dTawWFy9) has a mid-size plastic model section.
-Not as large as their Shinjuku store, but worth a look if you are staying nearby.
+Not as large as their other stores, but worth a look if you are staying nearby.
 
 ![front](./assets/labi_shibuya/front.jpg)
 
@@ -340,18 +376,35 @@ figure and gunpla fans, but there is a decent scale model section, and good sele
 
 ![20250528_124028](./assets/yellow_submarine/20250528_124028.jpg)
 
+### Hobby Shop Sunny
+
+* Last visited: Dec 2026
+* Tax free? No
+
+Excellent stock of Japanese and foreign brand kits.
+They carry a very complete range of current releases, and also some older releases.
+
+They don't do tax free, however the cash prices are often better than tax free prices at most other stores.
+
+There's no photography allowed in the store, so I can just show the entrance:
+
+![20261210_124421](assets/sunny/20261210_124421.jpg)
+
 ## Credits and References
 
 * Stores
     * Hobby Base Yellow Submarine (イエローサブマリン秋葉原本店★ミント) [(map)](https://maps.app.goo.gl/FaotHUwSqdSYQCEe9)
+    * Hobby Shop Sunny [(map)](https://maps.app.goo.gl/QJkibXqeLK4LaSc59)
     * Joshin ōji [(map)](https://maps.app.goo.gl/qTrUFNYhpzNzjVFQ7)
     * Leonardo レオナルド LG [(map)](https://maps.app.goo.gl/doggiAeGHoNbsRdWA)
     * Leonardo レオナルド LG 2 [(map)](https://maps.app.goo.gl/epCyUSCJ6Rq5QRVQ6)
     * Leonardo レオナルド ET [(map)](https://maps.app.goo.gl/zno9LJZfB6srvGj2A)
     * Surugaya Akihabara Plastic model Hall (駿河屋 秋葉原プラモデル館) [(map)](https://maps.app.goo.gl/nk46VQiiE7XfvcVf7)
+    * TAMIYA MODELERS STORE タミヤモデラーズストア [(map)](https://maps.app.goo.gl/qpMfiYNEHXkkjDo66)
     * Tamiya Plamodel Factory Shimbashi [(map)](https://maps.app.goo.gl/fcrvZnkwigfwXry69)
     * TamTam Hobby Shop Akihabara (ホビーショップ タムタム 秋葉原店) [(map)](https://maps.app.goo.gl/p4TN4LKgZkPQawz38)
     * Volks Akihabara Hobby Paradise 2 [(map)](https://maps.app.goo.gl/J2nAG5kitN1tRSQY6)
+    * YAMADA Denki LABI1 Ikebukuro (ヤマダデンキ LABI 池袋本店) [(map)](https://maps.app.goo.gl/ukDP3Y1BEdPQDWMe6)
     * YAMADA Denki LABI Shibuya (ヤマダデンキ LABI 渋谷店) [(map)](https://maps.app.goo.gl/b3csASYb5dTawWFy9)
     * YAMADA Denki LABI Shinjuku Nishiguchi (ヤマダデンキ LABI新宿西口館) [(map)](https://maps.app.goo.gl/oKXEpBUt9x1sKuNq8)
     * YFS (ミニチュア人形のYFS) [(map)](https://maps.app.goo.gl/domj4GE8NKSXL8UR7)
