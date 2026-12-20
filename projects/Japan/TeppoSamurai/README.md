@@ -1,4 +1,4 @@
-# #xxx Teppo Samurai Hiruko Hachirota
+# #183 Teppo Samurai Hiruko Hachirota
 
 Teppo Samurai 蛭子八郎太 Hiruko Hachirota was created by Hayao Miyazaki and sculpted by Rokujiro for a 1:35 kit from Modelkasten. Painted for the December 2026 figure painting challenge, hosted by our local 48hr Group Build Club.
 

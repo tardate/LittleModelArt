@@ -1,6 +1,6 @@
-# 182 Little Model Art Projects
+# 183 Little Model Art Projects
 
-> Latest addition :sparkles: [Nakajima A2N1-2](./projects/IJN/NakajimaA2N/A2N1-2) - Building and motorizing the Nakajima A2N1-2 from Fine Molds in 1:72. It was the first Japanese-designed carrier-borne fighter.
+> Latest addition :sparkles: [Teppo Samurai Hiruko Hachirota](./projects/Japan/TeppoSamurai) - Teppo Samurai 蛭子八郎太 Hiruko Hachirota was created by Hayao Miyazaki and sculpted by Rokujiro for a 1:35 kit from Modelkasten. Painted for the December 2026 figure painting challenge, hosted by our local 48hr Group Build Club.
 
 Just my personal collection of scale modelling, miniatures, and art projects.
 
