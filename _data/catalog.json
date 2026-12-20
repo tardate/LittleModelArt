@@ -2,7 +2,7 @@
     {
         "name": "Teppo Samurai Hiruko Hachirota",
         "description": "Teppo Samurai \u86ed\u5b50\u516b\u90ce\u592a Hiruko Hachirota was created by Hayao Miyazaki and sculpted by Rokujiro for a 1:35 kit from Modelkasten. Painted for the December 2026 figure painting challenge, hosted by our local 48hr Group Build Club.",
-        "categories": "Figures, Japan",
+        "categories": "Figures, Japan, Modelkasten, SG 48hr GB, Group Builds",
         "relative_path": "projects/japan/tepposamurai",
         "updated_at": "2026-12-20T03:34:00Z",
         "created_at": "2026-12-20T03:34:00Z",
@@ -12,7 +12,7 @@
     {
         "name": "Nakajima A2N1-2",
         "description": "Building and motorizing the Nakajima A2N1-2 from Fine Molds in 1:72. It was the first Japanese-designed carrier-borne fighter.",
-        "categories": "Aircraft - military, Japan, IJN, Fine Molds",
+        "categories": "Aircraft - military, Japan, IJN, Fine Molds, SG 48hr GB, Group Builds",
         "relative_path": "projects/ijn/nakajimaa2n/a2n1-2",
         "updated_at": "2026-11-23T15:24:00Z",
         "created_at": "2026-11-23T15:24:00Z",
@@ -42,7 +42,7 @@
     {
         "name": "Br\u00fctsch Mopetta 1956",
         "description": "Building the Br\u00fctsch Mopetta 1956 1:24 resin kit from ZoomOn, finished with a chap enjoying a drive in the country.",
-        "categories": "Vehicles - civil, Germany, ZoomOn",
+        "categories": "Vehicles - civil, Germany, ZoomOn, SG 48hr GB, Group Builds",
         "relative_path": "projects/germany/brutschmopetta",
         "updated_at": "2026-10-19T12:03:00Z",
         "created_at": "2026-10-19T12:03:00Z",
@@ -62,7 +62,7 @@
     {
         "name": "Spitfire Mk.IX",
         "description": "Spitfire Mk.IX JE-J as flown by Wing Commander Johnnie Johnson. The ICM 1:48 kit build was largely completed during a 48-hour group build, but finished on a diorama base over a couple of weeks.",
-        "categories": "Aircraft - military, UK, Canada, ICM",
+        "categories": "Aircraft - military, UK, Canada, ICM, SG 48hr GB, Group Builds",
         "relative_path": "projects/spitfire/ix",
         "updated_at": "2026-10-12T13:10:00Z",
         "created_at": "2026-10-12T13:10:00Z",
@@ -82,7 +82,7 @@
     {
         "name": "HMS Fearless",
         "description": "Building the vintage classic HMS Fearless from Airfix in 1:600 scale.",
-        "categories": "Ships - military, UK, Airfix",
+        "categories": "Ships - military, UK, Airfix, SG 48hr GB, Group Builds",
         "relative_path": "projects/royalnavy/hmsfearless",
         "updated_at": "2026-09-10T02:54:00Z",
         "created_at": "2026-09-10T02:54:00Z",
@@ -92,7 +92,7 @@
     {
         "name": "Trident 1C",
         "description": "Building the Hawker Siddeley HS-121 Trident 1C from X-Scale in 1:144 scale. Depicts G-ARPA in service with British European Airways (BEA) in 1966.",
-        "categories": "Aircraft - civil, UK, X-Scale",
+        "categories": "Aircraft - civil, UK, X-Scale, SG 48hr GB, Group Builds",
         "relative_path": "projects/uk/trident1c",
         "updated_at": "2026-09-01T11:28:00Z",
         "created_at": "2026-09-01T11:28:00Z",
@@ -172,7 +172,7 @@
     {
         "name": "Shenyang J-5",
         "description": "Building the Shenyang J-5 (MiG-17F) as flown by Vietnam People's Air Force, 1969. This is the Airfix 1:72 kit.",
-        "categories": "Aircraft - military, China, Vietnam, Airfix",
+        "categories": "Aircraft - military, China, Vietnam, Airfix, SG 48hr GB, Group Builds",
         "relative_path": "projects/plaaf/j5",
         "updated_at": "2026-04-19T10:33:00Z",
         "created_at": "2026-04-19T10:33:00Z",
@@ -422,7 +422,7 @@
     {
         "name": "Miles Master",
         "description": "Building the Dora Wings Miles M.9 Master Mk. I in 1:48 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2025.",
-        "categories": "Aircraft - military, UK, Dora Wings",
+        "categories": "Aircraft - military, UK, Dora Wings, M4H 48hr GB, Group Builds",
         "relative_path": "projects/raf/milesmaster",
         "updated_at": "2025-03-16T14:11:00Z",
         "created_at": "2025-03-16T14:11:00Z",
@@ -702,8 +702,8 @@
     {
         "id": "#113",
         "name": "Morane Saulnier MS.230",
-        "description": "Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.",
-        "categories": "Aircraft - military, France, Dora Wings",
+        "description": "Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.",
+        "categories": "Aircraft - military, France, Dora Wings, M4H 48hr GB, Group Builds",
         "relative_path": "projects/france/moranesaulnier/ms230",
         "updated_at": "2024-03-08T08:22:10Z",
         "created_at": "2024-03-08T08:22:10Z",
@@ -1063,7 +1063,7 @@
         "id": "#077",
         "name": "Mitsubishi A5M2b",
         "description": "Building the Wingsy Kits A5M2b in-flight for the 2023 Model Officers Mess birthday bash raising money and awareness for the Models for Heroes charity.",
-        "categories": "Aircraft - military, Japan, IJN, Electronics, Wingsy Kits",
+        "categories": "Aircraft - military, Japan, IJN, Electronics, Wingsy Kits, M4H 48hr GB, Group Builds",
         "relative_path": "projects/ijn/mitsubishia5m2b",
         "updated_at": "2023-03-13T01:59:34Z",
         "created_at": "2023-03-13T01:59:34Z",

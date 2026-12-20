@@ -137,6 +137,8 @@ Some final shots of the Dora Wings Miles M.9 Master Mk. I. Nice kit, took a few 
     * [on scalemates](https://www.scalemates.com/kits/dora-wings-dw48033-miles-m9-master-mk-i--1290508)
     * [on dorawings.com](https://dorawings.com/index.php?route=product/product&product_id=91)
     * [instructions](./assets/DW48033-instructions.pdf)
+    * Purchased from Dora Wings for €27.00 (Aug-2023).
+* <https://48-48.org/>
 
 ### Research References
 

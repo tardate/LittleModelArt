@@ -5,7 +5,10 @@
         "summary": "Teppo Samurai \u86ed\u5b50\u516b\u90ce\u592a Hiruko Hachirota was created by Hayao Miyazaki and sculpted by Rokujiro for a 1:35 kit from Modelkasten. Painted for the December 2026 figure painting challenge, hosted by our local 48hr Group Build Club.",
         "tags": [
             "Figures",
-            "Japan"
+            "Japan",
+            "Modelkasten",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/ijn/nakajimaa2n/a2n1-2/": {
@@ -16,7 +19,9 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Fine Molds"
+            "Fine Molds",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/britisharmy/ferretmk2/": {
@@ -44,7 +49,9 @@
         "tags": [
             "Vehicles - civil",
             "Germany",
-            "ZoomOn"
+            "ZoomOn",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/spitfire/vii/": {
@@ -65,7 +72,9 @@
             "Aircraft - military",
             "UK",
             "Canada",
-            "ICM"
+            "ICM",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/raf/raf-pilots-and-ground-personnel/": {
@@ -85,7 +94,9 @@
         "tags": [
             "Ships - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/uk/trident1c/": {
@@ -95,7 +106,9 @@
         "tags": [
             "Aircraft - civil",
             "UK",
-            "X-Scale"
+            "X-Scale",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/britisharmy/bofors40mm/": {
@@ -185,7 +198,9 @@
             "Aircraft - military",
             "China",
             "Vietnam",
-            "Airfix"
+            "Airfix",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/figures/taikoninja/": {
@@ -456,7 +471,9 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Dora Wings"
+            "Dora Wings",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/usa/luellabates/": {
@@ -758,11 +775,13 @@
     "/projects/france/moranesaulnier/ms230/": {
         "id": 113,
         "title": "Morane Saulnier MS.230",
-        "summary": "Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.",
+        "summary": "Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.",
         "tags": [
             "Aircraft - military",
             "France",
-            "Dora Wings"
+            "Dora Wings",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/raf/gloster/gladiator/": {
@@ -1156,7 +1175,9 @@
             "Japan",
             "IJN",
             "Electronics",
-            "Wingsy Kits"
+            "Wingsy Kits",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/walnutchallenge/teddybearviking/": {

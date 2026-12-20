@@ -210,6 +210,9 @@ Amazing - the model got featured as the Model Officers' Mess banner for April 20
 * A5M2b "Claude" (early version) Wingsy Kits No. D5-03 1:48
     * [on scalemates](https://www.scalemates.com/kits/wingsy-kits-d5-03-a5m2b-claude-early-version--1073901)
     * [on Wingsy Kits site](https://www.wingsykits.com/product/d5-03-ijn-type-96-carrier-based-fighter-ii-a5m2b-claude-early-version-148/)
+    * [instructions](./assets/D5-03-instructions.pdf)
+    * Purchased from Wingsy Kits for US$35.00 (Aug-2022).
+* <https://48-48.org/>
 * [ATtiny85 datasheet](https://www.microchip.com/en-us/product/ATTINY85)
 * [2N7000 datasheet](https://www.futurlec.com/Transistors/2N7000.shtml)
 * [1N4001 Datasheet](https://www.futurlec.com/Diodes/1N4001.shtml)

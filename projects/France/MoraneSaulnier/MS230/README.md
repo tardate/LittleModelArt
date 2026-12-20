@@ -1,6 +1,6 @@
 # #113 Morane Saulnier MS.230
 
-Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.
+Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.
 
 ![Build](./assets/MS230_build.jpg?raw=true)
 
@@ -86,6 +86,8 @@ the motor took most of a day to put together and paint
     * [on scalemates](https://www.scalemates.com/kits/dora-wings-dw48037-morane-saulnier-ms230--1343587)
     * [on Dora Wings site](https://dorawings.com/index.php?route=product/product&product_id=120)
     * [instructions](./assets/DW48037-instructions.pdf)
+    * Purchased from Dora Wings for €27.00 (Aug-2023).
+* <https://48-48.org/>
 
 ### Research References
 
