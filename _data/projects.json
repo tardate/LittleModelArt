@@ -7,7 +7,8 @@
             "Figures",
             "Japan",
             "Modelkasten",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/ijn/nakajimaa2n/a2n1-2/": {
@@ -19,7 +20,8 @@
             "Japan",
             "IJN",
             "Fine Molds",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/britisharmy/ferretmk2/": {
@@ -48,7 +50,8 @@
             "Vehicles - civil",
             "Germany",
             "ZoomOn",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/spitfire/vii/": {
@@ -70,7 +73,8 @@
             "UK",
             "Canada",
             "ICM",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/raf/raf-pilots-and-ground-personnel/": {
@@ -91,7 +95,8 @@
             "Ships - military",
             "UK",
             "Airfix",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/uk/trident1c/": {
@@ -102,7 +107,8 @@
             "Aircraft - civil",
             "UK",
             "X-Scale",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/britisharmy/bofors40mm/": {
@@ -193,7 +199,8 @@
             "China",
             "Vietnam",
             "Airfix",
-            "SG 48hr GB"
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/figures/taikoninja/": {
@@ -464,7 +471,9 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Dora Wings"
+            "Dora Wings",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/usa/luellabates/": {
@@ -766,11 +775,13 @@
     "/projects/france/moranesaulnier/ms230/": {
         "id": 113,
         "title": "Morane Saulnier MS.230",
-        "summary": "Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.",
+        "summary": "Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.",
         "tags": [
             "Aircraft - military",
             "France",
-            "Dora Wings"
+            "Dora Wings",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/raf/gloster/gladiator/": {
@@ -1164,7 +1175,9 @@
             "Japan",
             "IJN",
             "Electronics",
-            "Wingsy Kits"
+            "Wingsy Kits",
+            "M4H 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/walnutchallenge/teddybearviking/": {

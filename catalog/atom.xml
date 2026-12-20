@@ -25,6 +25,7 @@
     <category term="Japan"/>
     <category term="Modelkasten"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/ijn/nakajimaa2n/a2n1-2/</id>
@@ -39,6 +40,7 @@
     <category term="IJN"/>
     <category term="Fine Molds"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/britisharmy/ferretmk2/</id>
@@ -74,6 +76,7 @@
     <category term="Germany"/>
     <category term="ZoomOn"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/spitfire/vii/</id>
@@ -100,6 +103,7 @@
     <category term="Canada"/>
     <category term="ICM"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/raf/raf-pilots-and-ground-personnel/</id>
@@ -125,6 +129,7 @@
     <category term="UK"/>
     <category term="Airfix"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/uk/trident1c/</id>
@@ -138,6 +143,7 @@
     <category term="UK"/>
     <category term="X-Scale"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/britisharmy/bofors40mm/</id>
@@ -245,6 +251,7 @@
     <category term="Vietnam"/>
     <category term="Airfix"/>
     <category term="SG 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/figures/taikoninja/</id>
@@ -566,6 +573,8 @@
     <category term="Aircraft - military"/>
     <category term="UK"/>
     <category term="Dora Wings"/>
+    <category term="M4H 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/usa/luellabates/</id>
@@ -923,11 +932,13 @@
     <g:image_link>https://modelart.tardate.com/projects/france/moranesaulnier/ms230/assets/ms230_build.jpg</g:image_link>
     <updated>2024-03-08T08:22:10Z</updated>
     <title>#113 Morane Saulnier MS.230</title>
-    <summary>Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.</summary>
-    <content type="html">&lt;div&gt;&lt;p&gt;Building the Dora Wings Morane Saulnier MS.230 for the 2024 Models for Heroes 48x48 group build.&lt;/p&gt;&lt;img src="https://modelart.tardate.com/projects/france/moranesaulnier/ms230/assets/ms230_build.jpg" /&gt;&lt;/div&gt;</content>
+    <summary>Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.</summary>
+    <content type="html">&lt;div&gt;&lt;p&gt;Building the Dora Wings Morane Saulnier MS.230 for the Models for Heroes/Model Officers Mess 48x48 Group Build 2024.&lt;/p&gt;&lt;img src="https://modelart.tardate.com/projects/france/moranesaulnier/ms230/assets/ms230_build.jpg" /&gt;&lt;/div&gt;</content>
     <category term="Aircraft - military"/>
     <category term="France"/>
     <category term="Dora Wings"/>
+    <category term="M4H 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/raf/gloster/gladiator/</id>
@@ -1394,6 +1405,8 @@
     <category term="IJN"/>
     <category term="Electronics"/>
     <category term="Wingsy Kits"/>
+    <category term="M4H 48hr GB"/>
+    <category term="Group Builds"/>
   </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/walnutchallenge/teddybearviking/</id>
