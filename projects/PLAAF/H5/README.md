@@ -1,4 +1,4 @@
-# #xxx Harbin HR-5
+# #184 Harbin HR-5
 
 Building the Trumpeter 1:72 kit of the Harbin HR-5, the Chinese reconnaissance version of the IL-28.
 
