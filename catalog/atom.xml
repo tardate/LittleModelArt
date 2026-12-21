@@ -7,12 +7,24 @@
   <id>https://modelart.tardate.com/</id>
   <icon>https://modelart.tardate.com/catalog/assets/images/favicon-32x32.png</icon>
   <logo>https://modelart.tardate.com/catalog/assets/images/favicon-32x32.png</logo>
-  <updated>2026-12-20T03:34:00Z</updated>
+  <updated>2026-12-21T07:32:00Z</updated>
   <author>
     <name>Paul Gallagher</name>
     <email>gallagher.paul@gmail.com</email>
     <uri>https://github.com/tardate</uri>
   </author>
+  <entry>
+    <id>https://modelart.tardate.com/projects/plaaf/h5/</id>
+    <link href="https://modelart.tardate.com/projects/plaaf/h5/"/>
+    <g:image_link>https://modelart.tardate.com/projects/plaaf/h5/assets/h5_build.jpg</g:image_link>
+    <updated>2026-12-21T07:32:00Z</updated>
+    <title>#184 Harbin HR-5</title>
+    <summary>Building the Trumpeter 1:72 kit of the Harbin HR-5, the Chinese reconnaissance version of the IL-28.</summary>
+    <content type="html">&lt;div&gt;&lt;p&gt;Building the Trumpeter 1:72 kit of the Harbin HR-5, the Chinese reconnaissance version of the IL-28.&lt;/p&gt;&lt;img src="https://modelart.tardate.com/projects/plaaf/h5/assets/h5_build.jpg" /&gt;&lt;/div&gt;</content>
+    <category term="Aircraft - military"/>
+    <category term="China"/>
+    <category term="Trumpeter"/>
+  </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/japan/tepposamurai/</id>
     <link href="https://modelart.tardate.com/projects/japan/tepposamurai/"/>

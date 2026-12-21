@@ -1,6 +1,6 @@
-# 183 Little Model Art Projects
+# 184 Little Model Art Projects
 
-> Latest addition :sparkles: [Teppo Samurai Hiruko Hachirota](./projects/Japan/TeppoSamurai) - Teppo Samurai 蛭子八郎太 Hiruko Hachirota was created by Hayao Miyazaki and sculpted by Rokujiro for a 1:35 kit from Modelkasten. Painted for the December 2026 figure painting challenge, hosted by our local 48hr Group Build Club.
+> Latest addition :sparkles: [Harbin HR-5](./projects/PLAAF/H5) - Building the Trumpeter 1:72 kit of the Harbin HR-5, the Chinese reconnaissance version of the IL-28.
 
 Just my personal collection of scale modelling, miniatures, and art projects.
 
