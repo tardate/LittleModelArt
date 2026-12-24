@@ -7,12 +7,25 @@
   <id>https://modelart.tardate.com/</id>
   <icon>https://modelart.tardate.com/catalog/assets/images/favicon-32x32.png</icon>
   <logo>https://modelart.tardate.com/catalog/assets/images/favicon-32x32.png</logo>
-  <updated>2026-12-21T07:32:00Z</updated>
+  <updated>2026-12-24T16:00:00Z</updated>
   <author>
     <name>Paul Gallagher</name>
     <email>gallagher.paul@gmail.com</email>
     <uri>https://github.com/tardate</uri>
   </author>
+  <entry>
+    <id>https://modelart.tardate.com/projects/japan/xmaszee/</id>
+    <link href="https://modelart.tardate.com/projects/japan/xmaszee/"/>
+    <g:image_link>https://modelart.tardate.com/projects/japan/xmaszee/assets/xmaszee_build.jpg</g:image_link>
+    <updated>2026-12-24T16:00:00Z</updated>
+    <title>#185 Xmas Zee</title>
+    <summary>Merry Christmas! Spreading some cheer with a little Z-scale Rokuhan R45 roundy-roundy Christmas Cake.</summary>
+    <content type="html">&lt;div&gt;&lt;p&gt;Merry Christmas! Spreading some cheer with a little Z-scale Rokuhan R45 roundy-roundy Christmas Cake.&lt;/p&gt;&lt;img src="https://modelart.tardate.com/projects/japan/xmaszee/assets/xmaszee_build.jpg" /&gt;&lt;/div&gt;</content>
+    <category term="Vehicles - civil"/>
+    <category term="Railway"/>
+    <category term="Japan"/>
+    <category term="Rokuhan"/>
+  </entry>
   <entry>
     <id>https://modelart.tardate.com/projects/plaaf/h5/</id>
     <link href="https://modelart.tardate.com/projects/plaaf/h5/"/>
