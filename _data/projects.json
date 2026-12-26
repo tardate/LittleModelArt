@@ -7,7 +7,8 @@
             "Vehicles - civil",
             "Railway",
             "Japan",
-            "Rokuhan"
+            "Rokuhan",
+            "Electronics"
         ]
     },
     "/projects/plaaf/h5/": {
@@ -160,7 +161,9 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "SG 48hr GB",
+            "Group Builds"
         ]
     },
     "/projects/ijn/hayasui/": {
@@ -628,7 +631,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Hasegawa"
+            "Hasegawa",
+            "Group Builds"
         ]
     },
     "/projects/ijn/mitsubishig3m/g3m3model23/": {
@@ -640,7 +644,8 @@
             "Japan",
             "IJN",
             "Electronics",
-            "Hasegawa"
+            "Hasegawa",
+            "Group Builds"
         ]
     },
     "/projects/raf/gloster/meteorfr9/": {
