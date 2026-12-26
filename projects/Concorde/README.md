@@ -1,6 +1,6 @@
 # #059 Concorde
 
-Last flight of the Concorde - the Airfix 1:114 with LED effects in 1970s travel-agent chic.
+Last flight of the Concorde - the Airfix 1:144 with LED effects in 1970s travel-agent chic.
 
 ![Build](./assets/Concorde_build.jpg?raw=true)
 
@@ -37,8 +37,6 @@ A simple LED circuit powered from a 12V adapter (because I had some spare 12V LE
 
 ![schematic](./assets/Concorde_schematic.jpg?raw=true)
 
-![bb_build](./assets/Concorde_bb_build.jpg?raw=true)
-
 ### Build Log
 
 Where did the pics go? Seems like I neglected to photo the early stages of the build.
@@ -63,7 +61,6 @@ With power applied...
 ![build05a](./assets/build05a.jpg?raw=true)
 ![build05b](./assets/build05b.jpg?raw=true)
 ![build05c](./assets/build05c.jpg?raw=true)
-![build05d](./assets/build05d.jpg?raw=true)
 
 The kit captures the wing geometry beautifully (for all its other faults).
 
@@ -80,3 +77,4 @@ I have it flying over my desk now;-)
 * Concorde Gift Set Airfix No. A50189 1:144
     * [on scalemates](https://www.scalemates.com/kits/airfix-a50189-concorde--1325492)
     * [instructions](./assets/A50189-instructions.pdf)
+    * Purchased from Hobby Bounties for S$99.00 (Aug-2022)
