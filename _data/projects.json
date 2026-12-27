@@ -7,7 +7,9 @@
             "Vehicles - civil",
             "Railway",
             "Japan",
-            "Rokuhan"
+            "Rokuhan",
+            "Electronics",
+            "1:220"
         ]
     },
     "/projects/plaaf/h5/": {
@@ -17,7 +19,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/japan/tepposamurai/": {
@@ -29,7 +32,8 @@
             "Japan",
             "Modelkasten",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:35"
         ]
     },
     "/projects/ijn/nakajimaa2n/a2n1-2/": {
@@ -42,7 +46,8 @@
             "IJN",
             "Fine Molds",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:72"
         ]
     },
     "/projects/britisharmy/ferretmk2/": {
@@ -52,7 +57,8 @@
         "tags": [
             "Vehicles - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:35"
         ]
     },
     "/projects/craft/pikachu-bookmark/": {
@@ -72,7 +78,8 @@
             "Germany",
             "ZoomOn",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:24"
         ]
     },
     "/projects/spitfire/vii/": {
@@ -82,7 +89,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "ICM"
+            "ICM",
+            "1:48"
         ]
     },
     "/projects/spitfire/ix/": {
@@ -95,7 +103,8 @@
             "Canada",
             "ICM",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:48"
         ]
     },
     "/projects/raf/raf-pilots-and-ground-personnel/": {
@@ -105,7 +114,8 @@
         "tags": [
             "Figures",
             "UK",
-            "ICM"
+            "ICM",
+            "1:48"
         ]
     },
     "/projects/royalnavy/hmsfearless/": {
@@ -117,7 +127,8 @@
             "UK",
             "Airfix",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:600"
         ]
     },
     "/projects/uk/trident1c/": {
@@ -129,7 +140,8 @@
             "UK",
             "X-Scale",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:144"
         ]
     },
     "/projects/britisharmy/bofors40mm/": {
@@ -140,7 +152,8 @@
             "Vehicles - military",
             "Artillery",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:76"
         ]
     },
     "/projects/plaaf/j7eb/": {
@@ -150,7 +163,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:144"
         ]
     },
     "/projects/raf/hawker/furyi/": {
@@ -160,7 +174,10 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "SG 48hr GB",
+            "Group Builds",
+            "1:48"
         ]
     },
     "/projects/ijn/hayasui/": {
@@ -174,7 +191,8 @@
             "Support Vessel",
             "Aoshima",
             "Electronics",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:700"
         ]
     },
     "/projects/ijn/aichid3a/zuikakud3a2/": {
@@ -185,7 +203,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Fujimi"
+            "Fujimi",
+            "1:72"
         ]
     },
     "/projects/ijn/asagumo/": {
@@ -197,7 +216,8 @@
             "Japan",
             "IJN",
             "Destroyer",
-            "Hasegawa"
+            "Hasegawa",
+            "1:700"
         ]
     },
     "/projects/wwii/bloodredskies/": {
@@ -208,7 +228,8 @@
             "Aircraft - military",
             "Nazi Germany",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/plaaf/j5/": {
@@ -221,7 +242,8 @@
             "Vietnam",
             "Airfix",
             "SG 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:72"
         ]
     },
     "/projects/figures/taikoninja/": {
@@ -231,7 +253,8 @@
         "tags": [
             "Figures",
             "Japan",
-            "3D Print Design"
+            "3D Print Design",
+            "54mm"
         ]
     },
     "/projects/ijn/nakajimaa6m2n/pacificpitstop/": {
@@ -242,7 +265,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "ARII"
+            "ARII",
+            "1:144"
         ]
     },
     "/projects/ukraine/ural4320/": {
@@ -252,7 +276,8 @@
         "tags": [
             "Vehicles - military",
             "Ukraine",
-            "ICM"
+            "ICM",
+            "1:72"
         ]
     },
     "/projects/ijn/kawanishin1k/n1k2j/prototype/": {
@@ -264,7 +289,8 @@
             "Japan",
             "IJN",
             "Platz",
-            "Yamada Kagaku"
+            "Yamada Kagaku",
+            "1:144"
         ]
     },
     "/projects/uk/boac-boeing-314a-clipper/": {
@@ -274,7 +300,8 @@
         "tags": [
             "Aircraft - civil",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:144"
         ]
     },
     "/projects/raf/gloster/javelin/": {
@@ -286,7 +313,8 @@
             "UK",
             "Singapore",
             "Gloster",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:48"
         ]
     },
     "/projects/ijn/aichie11a/e11a/": {
@@ -297,7 +325,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Fujimi"
+            "Fujimi",
+            "1:72"
         ]
     },
     "/projects/wwii/confrontationontarawa/": {
@@ -309,7 +338,8 @@
             "Japan",
             "IJN",
             "USMC",
-            "Master Box"
+            "Master Box",
+            "1:35"
         ]
     },
     "/projects/japan/subaru360/": {
@@ -319,7 +349,8 @@
         "tags": [
             "Vehicles - civil",
             "Japan",
-            "Hasegawa"
+            "Hasegawa",
+            "1:24"
         ]
     },
     "/projects/ijn/tuggerset/": {
@@ -333,7 +364,8 @@
             "Support Vessel",
             "Tamiya",
             "Hasegawa",
-            "Aoshima"
+            "Aoshima",
+            "1:700"
         ]
     },
     "/projects/royalnavy/fairey/flycatcher/": {
@@ -343,7 +375,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Armory"
+            "Armory",
+            "1:48"
         ]
     },
     "/projects/ijn/sakura/": {
@@ -355,7 +388,8 @@
             "Japan",
             "IJN",
             "Destroyer",
-            "Fujimi"
+            "Fujimi",
+            "1:700"
         ]
     },
     "/projects/usa/f4fwildcat/fm2/": {
@@ -366,7 +400,8 @@
             "Aircraft - military",
             "USA",
             "Electronics",
-            "Sweet"
+            "Sweet",
+            "1:144"
         ]
     },
     "/projects/soviet/d44/": {
@@ -376,7 +411,8 @@
         "tags": [
             "Vehicles - military",
             "Soviet Union",
-            "Trumpeter"
+            "Trumpeter",
+            "1:35"
         ]
     },
     "/projects/britisharmy/bedfordtrucks/": {
@@ -386,7 +422,8 @@
         "tags": [
             "Vehicles - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:76"
         ]
     },
     "/projects/ijn/yokosukad4y/d4y2/": {
@@ -397,7 +434,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Micro Ace"
+            "Micro Ace",
+            "1:72"
         ]
     },
     "/projects/ukraine/leopard2a6/": {
@@ -409,7 +447,8 @@
             "AFV",
             "Ukraine",
             "ICM",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:72"
         ]
     },
     "/projects/japan/targetfixation/": {
@@ -419,7 +458,8 @@
         "tags": [
             "Ships - civil",
             "Japan",
-            "Green Max"
+            "Green Max",
+            "1:150"
         ]
     },
     "/projects/scifiandfantasy/scopedog/": {
@@ -438,7 +478,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ija/mitsubishiki15/ki15ii/": {
@@ -449,7 +490,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "ARII"
+            "ARII",
+            "1:72"
         ]
     },
     "/projects/japan/soya/": {
@@ -460,7 +502,8 @@
             "Ships - civil",
             "Japan",
             "Foresight",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:700"
         ]
     },
     "/projects/uk/jaguaretype/": {
@@ -471,7 +514,8 @@
             "Vehicles - civil",
             "UK",
             "Airfix",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:43"
         ]
     },
     "/projects/ijn/kurenavalarsenal/": {
@@ -482,7 +526,8 @@
             "Ships - military",
             "Japan",
             "IJN",
-            "Fujimi"
+            "Fujimi",
+            "1:3000"
         ]
     },
     "/projects/raf/milesmaster/": {
@@ -494,7 +539,8 @@
             "UK",
             "Dora Wings",
             "M4H 48hr GB",
-            "Group Builds"
+            "Group Builds",
+            "1:48"
         ]
     },
     "/projects/usa/luellabates/": {
@@ -509,7 +555,8 @@
             "Roden",
             "Germania Figuren",
             "Laser Cut Design",
-            "3D Print Design"
+            "3D Print Design",
+            "1:72"
         ]
     },
     "/projects/ija/kawasakiki45/ki45kaiotsu/": {
@@ -520,7 +567,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "Hasegawa"
+            "Hasegawa",
+            "1:72"
         ]
     },
     "/projects/royalnavy/forcez/hmsrepulse/": {
@@ -531,7 +579,8 @@
             "Ships - military",
             "UK",
             "Battlecruiser",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/ijn/aichid3a/akagid3aflight/": {
@@ -543,7 +592,8 @@
             "Japan",
             "IJN",
             "Airfix",
-            "ZTS Plastyk"
+            "ZTS Plastyk",
+            "1:72"
         ]
     },
     "/notebook/retailers/tokyo/": {
@@ -575,7 +625,8 @@
             "UK",
             "Germany",
             "Elan13",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/raf/bristol/f2b/f2bin72/": {
@@ -585,7 +636,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/germany/fokker/dr1/": {
@@ -595,7 +647,8 @@
         "tags": [
             "Aircraft - military",
             "Germany",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ukraine/zaporizhzhia/": {
@@ -606,7 +659,8 @@
             "Ships - military",
             "Submarine",
             "Ukraine",
-            "MikroMir"
+            "MikroMir",
+            "1:350"
         ]
     },
     "/projects/royalnavy/navalmineremoval/": {
@@ -628,7 +682,9 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Hasegawa"
+            "Hasegawa",
+            "Group Builds",
+            "1:72"
         ]
     },
     "/projects/ijn/mitsubishig3m/g3m3model23/": {
@@ -640,7 +696,9 @@
             "Japan",
             "IJN",
             "Electronics",
-            "Hasegawa"
+            "Hasegawa",
+            "Group Builds",
+            "1:72"
         ]
     },
     "/projects/raf/gloster/meteorfr9/": {
@@ -651,7 +709,8 @@
             "Aircraft - military",
             "UK",
             "Gloster",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ijn/mitsubishia6m/a6m2b/": {
@@ -662,7 +721,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Tamiya"
+            "Tamiya",
+            "1:72"
         ]
     },
     "/projects/ijn/kamikawamaru/": {
@@ -673,7 +733,8 @@
             "Ships - military",
             "Japan",
             "IJN",
-            "Aoshima"
+            "Aoshima",
+            "1:700"
         ]
     },
     "/projects/ijn/jintsu/": {
@@ -685,7 +746,8 @@
             "Japan",
             "IJN",
             "Light Cruiser",
-            "Fujimi"
+            "Fujimi",
+            "1:700"
         ]
     },
     "/projects/raf/typhoon/mkib_dday/": {
@@ -695,7 +757,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ija/type97/malaya1941/": {
@@ -706,7 +769,8 @@
             "Vehicles - military",
             "Japan",
             "IJA",
-            "Airfix"
+            "Airfix",
+            "1:76"
         ]
     },
     "/projects/spitfire/prxix/": {
@@ -716,7 +780,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ija/type95/onbetio/": {
@@ -727,7 +792,8 @@
             "Vehicles - military",
             "Japan",
             "IJA",
-            "IBG"
+            "IBG",
+            "1:72"
         ]
     },
     "/projects/spain/polikarpovi16/": {
@@ -737,7 +803,8 @@
         "tags": [
             "Aircraft - military",
             "Spain",
-            "ClearProp"
+            "ClearProp",
+            "1:72"
         ]
     },
     "/projects/napoleonic/britishgunner1815/": {
@@ -748,7 +815,8 @@
             "Figures",
             "Napoleonic",
             "UK",
-            "Elan13"
+            "Elan13",
+            "54mm"
         ]
     },
     "/projects/plaaf/jl8/": {
@@ -758,7 +826,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/ija/mitsubishiki51/ki51burma/": {
@@ -770,7 +839,8 @@
             "Japan",
             "IJA",
             "Electronics",
-            "ClearProp"
+            "ClearProp",
+            "1:144"
         ]
     },
     "/projects/ija/kawasakiki100/ki100itype5/": {
@@ -781,7 +851,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "Aoshima"
+            "Aoshima",
+            "1:72"
         ]
     },
     "/projects/bluestar/southlandstar/": {
@@ -790,7 +861,8 @@
         "summary": "Blue Star Lines M.V. Southland Star transiting Cook Strait in a gale",
         "tags": [
             "Ships - civil",
-            "UK"
+            "UK",
+            "1:150"
         ]
     },
     "/projects/france/moranesaulnier/ms230/": {
@@ -812,7 +884,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/raf/bristol/bulldog/": {
@@ -822,7 +895,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ijn/tone/": {
@@ -834,7 +908,8 @@
             "Japan",
             "IJN",
             "Heavy Cruiser",
-            "Aoshima"
+            "Aoshima",
+            "1:700"
         ]
     },
     "/projects/france/caudronrenault/cr714/": {
@@ -844,7 +919,8 @@
         "tags": [
             "Aircraft - military",
             "France",
-            "Dora Wings"
+            "Dora Wings",
+            "1:48"
         ]
     },
     "/projects/royalnavy/forcez/electraandexpress/": {
@@ -855,7 +931,8 @@
             "Ships - military",
             "UK",
             "Destroyer",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/ija/kawasakiki10/": {
@@ -866,7 +943,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "ICM"
+            "ICM",
+            "1:72"
         ]
     },
     "/projects/raf/hurricane/mki/": {
@@ -877,7 +955,8 @@
             "Aircraft - military",
             "UK",
             "Arma Hobby",
-            "Pit-Road"
+            "Pit-Road",
+            "1:72"
         ]
     },
     "/projects/ija/nakajimaki43-ii/": {
@@ -889,7 +968,8 @@
             "Japan",
             "IJA",
             "Hasegawa",
-            "Pit-Road"
+            "Pit-Road",
+            "1:72"
         ]
     },
     "/projects/dehavilland/beaver/": {
@@ -911,7 +991,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "ICM"
+            "ICM",
+            "1:72"
         ]
     },
     "/projects/japan/yanmar/yh6115/": {
@@ -921,7 +1002,8 @@
         "tags": [
             "Vehicles - civil",
             "Japan",
-            "Hasegawa"
+            "Hasegawa",
+            "1:35"
         ]
     },
     "/projects/japan/honda/supercub/": {
@@ -931,7 +1013,8 @@
         "tags": [
             "Vehicles - civil",
             "Japan",
-            "F-Toys"
+            "F-Toys",
+            "1:24"
         ]
     },
     "/projects/ijn/mitsubishia6m/a6m2n/ftoysfc54/": {
@@ -942,7 +1025,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "F-Toys"
+            "F-Toys",
+            "1:144"
         ]
     },
     "/projects/ija/kawasakiki61/ki61ii/": {
@@ -953,7 +1037,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "F-Toys"
+            "F-Toys",
+            "1:144"
         ]
     },
     "/projects/hidf/twinotter/": {
@@ -963,7 +1048,8 @@
         "tags": [
             "Aircraft - military",
             "Electronics",
-            "Revell"
+            "Revell",
+            "1:72"
         ]
     },
     "/projects/wwii/defiantmkivdo17z/": {
@@ -974,7 +1060,8 @@
             "Aircraft - military",
             "Nazi Germany",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/ukraine/fencer/": {
@@ -984,7 +1071,8 @@
         "tags": [
             "Aircraft - military",
             "Ukraine",
-            "Armory"
+            "Armory",
+            "1:144"
         ]
     },
     "/projects/ijn/militarytransports/": {
@@ -997,7 +1085,8 @@
             "Support Vessel",
             "IJN",
             "IJA",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/tarpchallenge/snowyfindsaride/": {
@@ -1006,7 +1095,8 @@
         "summary": "My Herg\u00e9 fanfic for the @justmakingconversation Great Tarp Build featuring the Dora Wings Percival Proctor & Vega Gull in 1:72",
         "tags": [
             "Aircraft - military",
-            "Dora Wings"
+            "Dora Wings",
+            "1:72"
         ]
     },
     "/projects/ukraine/usv/": {
@@ -1016,7 +1106,8 @@
         "tags": [
             "Ships - military",
             "Ukraine",
-            "MikroMir"
+            "MikroMir",
+            "1:35"
         ]
     },
     "/projects/japan/dauphin2/": {
@@ -1026,7 +1117,8 @@
         "tags": [
             "Aircraft - civil",
             "Japan",
-            "Trumpeter"
+            "Trumpeter",
+            "1:48"
         ]
     },
     "/projects/ija/type89igootsu/": {
@@ -1038,7 +1130,8 @@
             "AFV",
             "Japan",
             "IJA",
-            "IBG"
+            "IBG",
+            "1:72"
         ]
     },
     "/projects/jsdf/f-4ej/": {
@@ -1048,7 +1141,8 @@
         "tags": [
             "Aircraft - military",
             "Japan",
-            "Platz"
+            "Platz",
+            "1:144"
         ]
     },
     "/projects/wwii/racetojitra/": {
@@ -1075,7 +1169,8 @@
             "Vehicles - military",
             "Japan",
             "IJA",
-            "IBG"
+            "IBG",
+            "1:72"
         ]
     },
     "/projects/pla/t34-85/": {
@@ -1085,7 +1180,8 @@
         "tags": [
             "Vehicles - military",
             "China",
-            "Rye Field Model"
+            "Rye Field Model",
+            "1:35"
         ]
     },
     "/projects/ukraine/bayraktartb2/": {
@@ -1095,7 +1191,8 @@
         "tags": [
             "Aircraft - military",
             "Ukraine",
-            "ClearProp"
+            "ClearProp",
+            "1:48"
         ]
     },
     "/projects/ijn/ayanami/": {
@@ -1107,7 +1204,8 @@
             "Japan",
             "IJN",
             "Destroyer",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/ija/nakajimaki84/": {
@@ -1118,7 +1216,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "Arma Hobby"
+            "Arma Hobby",
+            "1:72"
         ]
     },
     "/projects/ijn/hashidate/": {
@@ -1131,7 +1230,8 @@
             "IJN",
             "Gunboat",
             "Tamiya",
-            "Laser Cut Design"
+            "Laser Cut Design",
+            "1:700"
         ]
     },
     "/projects/ijn/mitsubishia6m/sweet14110/": {
@@ -1142,7 +1242,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Sweet"
+            "Sweet",
+            "1:144"
         ]
     },
     "/projects/britisharmy/tilly10hp/": {
@@ -1152,7 +1253,8 @@
         "tags": [
             "Vehicles - military",
             "UK",
-            "ACE"
+            "ACE",
+            "1:72"
         ]
     },
     "/projects/ija/nakajimaki84/eggscale/": {
@@ -1174,7 +1276,8 @@
             "Aircraft - military",
             "UK",
             "Gloster",
-            "ClearProp"
+            "ClearProp",
+            "1:72"
         ]
     },
     "/projects/bellanca/pacemaker/": {
@@ -1184,7 +1287,8 @@
         "tags": [
             "Aircraft - civil",
             "USA",
-            "Dora Wings"
+            "Dora Wings",
+            "1:72"
         ]
     },
     "/projects/ijn/mitsubishia5m2b/": {
@@ -1217,7 +1321,8 @@
         "tags": [
             "Aircraft - civil",
             "Electronics",
-            "Fine Molds"
+            "Fine Molds",
+            "1:72"
         ]
     },
     "/projects/raf/mosquito/": {
@@ -1227,7 +1332,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/scifiandfantasy/uncfdreadnought/": {
@@ -1250,7 +1356,8 @@
             "AFV",
             "UK",
             "Nazi Germany",
-            "Pit-Road"
+            "Pit-Road",
+            "1:700"
         ]
     },
     "/projects/westland/whirlwindhas22/": {
@@ -1260,7 +1367,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/france/bleriotxi/": {
@@ -1284,7 +1392,8 @@
             "IJN",
             "Electronics",
             "Escort Carrier",
-            "Aoshima"
+            "Aoshima",
+            "1:700"
         ]
     },
     "/projects/ukraine/inspring/": {
@@ -1305,7 +1414,8 @@
             "Vehicles - military",
             "Poland",
             "Mirage Hobby",
-            "MiniArt"
+            "MiniArt",
+            "1:35"
         ]
     },
     "/projects/soviet/victoriii/": {
@@ -1316,7 +1426,8 @@
             "Ships - military",
             "Submarine",
             "Soviet Union",
-            "Dragon"
+            "Dragon",
+            "1:700"
         ]
     },
     "/projects/plaaf/j20/": {
@@ -1326,7 +1437,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:144"
         ]
     },
     "/projects/ija/mitsubishiki46/": {
@@ -1337,7 +1449,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "ARII"
+            "ARII",
+            "1:72"
         ]
     },
     "/projects/plan/type051c/shenyang/": {
@@ -1349,7 +1462,8 @@
             "China",
             "Electronics",
             "Destroyer",
-            "Trumpeter"
+            "Trumpeter",
+            "1:350"
         ]
     },
     "/projects/wwii/axisofchess/": {
@@ -1362,7 +1476,8 @@
             "AFV",
             "UK",
             "Germany",
-            "Pit-Road"
+            "Pit-Road",
+            "1:700"
         ]
     },
     "/projects/poland/pmw/orpslazak/": {
@@ -1372,7 +1487,8 @@
         "tags": [
             "Ships - military",
             "Poland",
-            "IBG"
+            "IBG",
+            "1:700"
         ]
     },
     "/projects/ijn/tachikawakky1/": {
@@ -1383,18 +1499,20 @@
             "Aircraft - military",
             "IJN",
             "Japan",
-            "Amodel"
+            "Amodel",
+            "1:72"
         ]
     },
     "/projects/concorde/": {
         "id": 59,
         "title": "Concorde",
-        "summary": "Last flight of the Concorde - the Airfix 1:114 with LED effects in 1970s travel-agent chic",
+        "summary": "Last flight of the Concorde - the Airfix 1:144 with LED effects in 1970s travel-agent chic",
         "tags": [
             "Aircraft - civil",
             "Electronics",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:144"
         ]
     },
     "/projects/p40/warhawk40k/": {
@@ -1404,7 +1522,8 @@
         "tags": [
             "Science Fiction",
             "Electronics",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/strv103/": {
@@ -1413,7 +1532,8 @@
         "summary": "Practicing some hull-down diorama effects with the Swedish Stridsvagn 103 using the Trumpeter 1:72 kit",
         "tags": [
             "Vehicles - military",
-            "Sweden"
+            "Sweden",
+            "1:72"
         ]
     },
     "/projects/raaf/boomerang/": {
@@ -1423,7 +1543,8 @@
         "tags": [
             "Aircraft - military",
             "Australia",
-            "Special Hobby"
+            "Special Hobby",
+            "1:72"
         ]
     },
     "/projects/p40/eggscale/": {
@@ -1445,7 +1566,8 @@
             "Ships - military",
             "Submarine",
             "UK",
-            "Dragon"
+            "Dragon",
+            "1:700"
         ]
     },
     "/projects/ijn/no13subchaser/": {
@@ -1457,7 +1579,8 @@
             "Japan",
             "IJN",
             "Submarine Chaser",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/japan/daihatsumidget/": {
@@ -1468,7 +1591,8 @@
             "Vehicles - civil",
             "Japan",
             "Micro Ace",
-            "ARII"
+            "ARII",
+            "1:32"
         ]
     },
     "/projects/poland/pzl/ts-11/": {
@@ -1478,7 +1602,8 @@
         "tags": [
             "Aircraft - military",
             "Poland",
-            "Arma Hobby"
+            "Arma Hobby",
+            "1:72"
         ]
     },
     "/projects/mongolwarriors/": {
@@ -1488,7 +1613,8 @@
         "tags": [
             "Figures",
             "Electronics",
-            "H\u00e4T"
+            "H\u00e4T",
+            "1:72"
         ]
     },
     "/projects/p40/afvclub68/": {
@@ -1499,7 +1625,8 @@
             "Aircraft - military",
             "USA",
             "China",
-            "AFV Club"
+            "AFV Club",
+            "1:144"
         ]
     },
     "/projects/p40/flyingtigers/": {
@@ -1510,7 +1637,8 @@
             "Aircraft - military",
             "USA",
             "China",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/raf/fairey/gannet/": {
@@ -1520,7 +1648,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/ija/tachikawaki55/": {
@@ -1531,7 +1660,8 @@
             "Aircraft - military",
             "Japan",
             "IJA",
-            "Fujimi"
+            "Fujimi",
+            "1:72"
         ]
     },
     "/projects/walnutchallenge/cossack/": {
@@ -1541,7 +1671,8 @@
         "tags": [
             "Figures",
             "Ukraine",
-            "Orion"
+            "Orion",
+            "1:72"
         ]
     },
     "/projects/ijn/fubuki/": {
@@ -1553,7 +1684,8 @@
             "Japan",
             "IJN",
             "Destroyer",
-            "Yamashita Hobby"
+            "Yamashita Hobby",
+            "1:700"
         ]
     },
     "/projects/royalnavy/hmssheffield/": {
@@ -1564,7 +1696,8 @@
             "Ships - military",
             "UK",
             "Destroyer",
-            "Dragon"
+            "Dragon",
+            "1:700"
         ]
     },
     "/projects/spitfire/xiv/": {
@@ -1574,7 +1707,8 @@
         "tags": [
             "Aircraft - civil",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:48"
         ]
     },
     "/projects/walnutchallenge/overboard/": {
@@ -1585,7 +1719,8 @@
             "Aircraft - military",
             "IJN",
             "Japan",
-            "North Star Models"
+            "North Star Models",
+            "1:700"
         ]
     },
     "/projects/ijn/nakajimab5n2/": {
@@ -1596,7 +1731,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/spitfire/vc/": {
@@ -1607,7 +1743,8 @@
             "Aircraft - military",
             "UK",
             "Electronics",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/westland/lynx/": {
@@ -1617,7 +1754,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "HobbyBoss"
+            "HobbyBoss",
+            "1:72"
         ]
     },
     "/projects/britisharmy/vauxhalldtypeambulance/": {
@@ -1627,7 +1765,8 @@
         "tags": [
             "Vehicles - military",
             "UK",
-            "Roden"
+            "Roden",
+            "1:72"
         ]
     },
     "/projects/royalnavy/buccaneer/": {
@@ -1637,7 +1776,8 @@
         "tags": [
             "Aircraft - military",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/raaf/wirraway/": {
@@ -1647,7 +1787,8 @@
         "tags": [
             "Aircraft - military",
             "Australia",
-            "Special Hobby"
+            "Special Hobby",
+            "1:72"
         ]
     },
     "/projects/soviet/t34-1942/": {
@@ -1657,7 +1798,8 @@
         "tags": [
             "Vehicles - military",
             "Soviet Union",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/walnutchallenge/kubelmagic/": {
@@ -1668,7 +1810,8 @@
             "Vehicles - military",
             "Electronics",
             "Nazi Germany",
-            "Brengun"
+            "Brengun",
+            "1:144"
         ]
     },
     "/projects/plaaf/j10s/": {
@@ -1678,7 +1821,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/soviet/polikarpov/i-153/": {
@@ -1689,7 +1833,8 @@
             "Aircraft - military",
             "China",
             "Soviet Union",
-            "ICM"
+            "ICM",
+            "1:72"
         ]
     },
     "/projects/royalnavy/forcez/hmsprinceofwales/": {
@@ -1700,7 +1845,8 @@
             "Ships - military",
             "UK",
             "Battleship",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/tornadoecr/": {
@@ -1711,7 +1857,8 @@
             "Aircraft - military",
             "Germany",
             "Electronics",
-            "Revell"
+            "Revell",
+            "1:144"
         ]
     },
     "/projects/wwii/thatisnotatoy/": {
@@ -1723,7 +1870,8 @@
             "Figures",
             "UK",
             "Airfix",
-            "Master Box"
+            "Master Box",
+            "1:35"
         ]
     },
     "/projects/plaaf/jf17/": {
@@ -1733,7 +1881,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/poland/pzl/p7a/": {
@@ -1743,7 +1892,8 @@
         "tags": [
             "Aircraft - military",
             "Poland",
-            "Arma Hobby"
+            "Arma Hobby",
+            "1:72"
         ]
     },
     "/projects/britisharmy/firefly/": {
@@ -1755,7 +1905,8 @@
             "AFV",
             "Electronics",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/royalnavy/forcez/hmasvampire/": {
@@ -1766,7 +1917,8 @@
             "Ships - military",
             "UK",
             "Destroyer",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/scifiandfantasy/redeyespacemarine/": {
@@ -1787,7 +1939,8 @@
             "Aircraft - military",
             "Japan",
             "IJN",
-            "ARII"
+            "ARII",
+            "1:72"
         ]
     },
     "/projects/ijn/i16i58/": {
@@ -1799,7 +1952,8 @@
             "Japan",
             "IJN",
             "Submarine",
-            "Tamiya"
+            "Tamiya",
+            "1:700"
         ]
     },
     "/projects/britisharmy/25pdr/": {
@@ -1810,7 +1964,8 @@
             "Vehicles - military",
             "Artillery",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:76"
         ]
     },
     "/projects/scifiandfantasy/tydiriumstrobe/module/": {
@@ -1830,7 +1985,8 @@
             "Aircraft - military",
             "Electronics",
             "UK",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/scifiandfantasy/tydiriumstrobe/": {
@@ -1849,7 +2005,8 @@
         "tags": [
             "Aircraft - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/wehrmacht/schnellboot/": {
@@ -1860,7 +2017,8 @@
             "Ships - military",
             "Electronics",
             "Nazi Germany",
-            "Bronco"
+            "Bronco",
+            "1:350"
         ]
     },
     "/projects/plan/type054a/": {
@@ -1871,7 +2029,8 @@
             "Ships - military",
             "China",
             "Frigate",
-            "Trumpeter"
+            "Trumpeter",
+            "1:700"
         ]
     },
     "/projects/poland/rwd8dwl/": {
@@ -1881,7 +2040,8 @@
         "tags": [
             "Aircraft - civil",
             "Poland",
-            "IBG"
+            "IBG",
+            "1:72"
         ]
     },
     "/projects/pla/ca30fueltransporter/": {
@@ -1891,7 +2051,8 @@
         "tags": [
             "Vehicles - military",
             "China",
-            "Trumpeter"
+            "Trumpeter",
+            "1:72"
         ]
     },
     "/projects/raf/typhoon/": {
@@ -1902,7 +2063,8 @@
             "Aircraft - military",
             "UK",
             "Electronics",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/japan/yatairamendoorbell/": {
@@ -1923,7 +2085,8 @@
         "summary": "Building the wonderful Paper Shipwright model of the historic Hurst Point Lighthouse, and bringing it to life with a Fl(4) W 15s LED array",
         "tags": [
             "Buildings",
-            "Electronics"
+            "Electronics",
+            "1:250"
         ]
     },
     "/projects/raf/harriergr1/": {
@@ -1934,7 +2097,8 @@
             "Aircraft - military",
             "UK",
             "Electronics",
-            "Airfix"
+            "Airfix",
+            "1:72"
         ]
     },
     "/projects/electronicart/aircraftnavigationlights/": {
