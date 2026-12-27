@@ -390,7 +390,7 @@ The build is based around the Aoshima 1:700 kit.
     * Purchased from Plaza Japan for ¥1,575 (Aug-2023)
 * Sky Wave Series Equipment For Japanese Navy Ships-WW2 (Set 7) Pit-Road No. E12 1:700
     * [on scalemates](https://www.scalemates.com/kits/pit-road-e12-equipment-japanese-navy-ships-ww2-set-7--1245027)
-    * [instructions](../../accessories/e12/assets/e12-instructions.pdf)
+    * [instructions](../../accessories/e12/assets/E12-instructions.pdf)
     * Purchased from Yodobashi Akihabara for ¥1,028 (May-2024)
 * Imperial Japanese Navy - Chilling on Deck (92 figures) ION Model No. J700-001 1:700
     * [on scalemates](https://www.scalemates.com/kits/ion-model-j700-001-imperial-japanese-navy-chilling-on-deck--1352342)
