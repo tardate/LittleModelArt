@@ -19,7 +19,7 @@ The Air Ministry made the decision that Mk Vc airframes should be converted to t
 [Spitfire Mk.IX ICM No. 48061 1:48](https://www.scalemates.com/kits/icm-48061-spitfire-mkix--140999) is a 2001 tooling.
 I got it included as part of the 2021 diorama set [WWII RAF Airfield ICM No. DS4802 1:48](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442).
 
-[![box-art](../../RAF/wwii-raf-airfield/assets/DS4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
+[![box-art](../../raf/wwii-raf-airfield/assets/ds4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
 
 The kit includes two schemes:
 
@@ -259,10 +259,10 @@ I cut the box with an [xTool S1 Laser Cutter at the library](https://leap.tardat
     * [on icm.com.ua](https://icm.com.ua/pack/wwii-raf-airfield-spitfire-mk-ix-spitfire-mk-vii-raf-pilots-and-ground-personnel/)
     * Purchased from IBG Models for €25.00 (Jun-2021)
     * Used for the following projects:
-        * [#135 Homecoming](../../RAF/Homecoming/)
-        * [#176 RAF Pilots and Ground Personnel](../../RAF/raf-pilots-and-ground-personnel/)
-        * [#177 Spitfire Mk.IX](../../Spitfire/IX/)
-        * [#178 Spitfire Mk.VII](../../Spitfire/VII/)
+        * [#135 Homecoming](../../raf/homecoming/)
+        * [#176 RAF Pilots and Ground Personnel](../../raf/raf-pilots-and-ground-personnel/)
+        * [#177 Spitfire Mk.IX](../../spitfire/ix/)
+        * [#178 Spitfire Mk.VII](../../spitfire/vii/)
 
 ### Research References
 

@@ -17,7 +17,7 @@ Extended, "pointed" wingtips were fitted to the Type C wings, increasing the win
 [Spitfire Mk.VII ICM No. 48062 1:48](https://www.scalemates.com/kits/icm-48062-spitfire-mk-vii--1316778) is a 2001 tooling.
 I got it included as part of the 2021 diorama set [WWII RAF Airfield ICM No. DS4802 1:48](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442).
 
-[![box-art](../../RAF/wwii-raf-airfield/assets/DS4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
+[![box-art](../../raf/wwii-raf-airfield/assets/ds4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
 
 [![box-art](./assets/48062-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-48062-spitfire-mk-vii--1316778)
 
@@ -156,10 +156,10 @@ Not a great kit, but at least I now have a pointy-wing example gracing my wall
     * [on icm.com.ua](https://icm.com.ua/pack/wwii-raf-airfield-spitfire-mk-ix-spitfire-mk-vii-raf-pilots-and-ground-personnel/)
     * Purchased from IBG Models for €25.00 (Jun-2021)
     * Used for the following projects:
-        * [#135 Homecoming](../../RAF/Homecoming/)
-        * [#176 RAF Pilots and Ground Personnel](../../RAF/raf-pilots-and-ground-personnel/)
-        * [#177 Spitfire Mk.IX](../../Spitfire/IX/)
-        * [#178 Spitfire Mk.VII](../../Spitfire/VII/)
+        * [#135 Homecoming](../../raf/homecoming/)
+        * [#176 RAF Pilots and Ground Personnel](../../raf/raf-pilots-and-ground-personnel/)
+        * [#177 Spitfire Mk.IX](../../spitfire/ix/)
+        * [#178 Spitfire Mk.VII](../../spitfire/vii/)
 
 ### Research References
 
