@@ -8,8 +8,8 @@ Painting up the set of figures from ICM in 1:48 scale.
 
 I've used these figures in a few projects:
 
-* [#135 Homecoming](../Homecoming/)
-* [#177 Spitfire Mk.IX](../../Spitfire/IX/)
+* [#135 Homecoming](../homecoming/)
+* [#177 Spitfire Mk.IX](../../spitfire/ix/)
 
 ### The Kit
 
@@ -163,17 +163,17 @@ I got it included as part of the diorama set [WWII RAF Airfield ICM No. DS4802 1
 * RAF Pilots and Ground Personnel (1939-1945) ICM No. 48081 1:48
     * [on scalemates](https://www.scalemates.com/kits/icm-48081-raf-pilots-and-ground-personnel--211639)
     * [on icm.com.ua](https://icm.com.ua/figure/raf-pilots-and-ground-personnel-1939-1945/)
-    * [instructions](./assets/48081-Instructions.pdf)
+    * [instructions](./assets/48081-instructions.pdf)
     * Purchased as part of DS4802
 * WWII RAF Airfield ICM No. DS4802 1:48
     * [on scalemates](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
     * [on icm.com.ua](https://icm.com.ua/pack/wwii-raf-airfield-spitfire-mk-ix-spitfire-mk-vii-raf-pilots-and-ground-personnel/)
     * Purchased from IBG Models for €25.00 (Jun-2021)
     * Used for the following projects:
-        * [#135 Homecoming](../../RAF/Homecoming/)
-        * [#176 RAF Pilots and Ground Personnel](../../RAF/raf-pilots-and-ground-personnel/)
-        * [#177 Spitfire Mk.IX](../../Spitfire/IX/)
-        * [#178 Spitfire Mk.VII](../../Spitfire/VII/)
+        * [#135 Homecoming](../../raf/homecoming/)
+        * [#176 RAF Pilots and Ground Personnel](../../raf/raf-pilots-and-ground-personnel/)
+        * [#177 Spitfire Mk.IX](../../spitfire/ix/)
+        * [#178 Spitfire Mk.VII](../../spitfire/vii/)
 
 ### Research References
 

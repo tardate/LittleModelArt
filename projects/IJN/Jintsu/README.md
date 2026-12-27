@@ -9,17 +9,17 @@ Building the Fujimi 1:700 kit of the IJN Light Cruiser Jintsū (神通) (じん�
 [Japanese cruiser Jintsū (神通) (じんつう)](https://en.wikipedia.org/wiki/Japanese_cruiser_Jints%C5%AB)
 was the second vessel completed in the three-ship Sendai-class.
 
-![oni-sendai](./assets/oni-sendai.jpg)
+![oni-sendai](./references/oni-sendai.jpg)
 
-![oni-sendai-2](./assets/oni-sendai-2.jpg)
+![oni-sendai-2](./references/oni-sendai-2.jpg)
 
 Commissioned in 1925, On 13 July 1943 in the
 [Battle of Kolombangara](https://en.wikipedia.org/wiki/Battle_of_Kolombangara),
 she was discovered during a night attack by American ships and sunk in combat.
 
-[![jintsu_1925_at_kure](./assets/jintsu_1925_at_kure.jpg)](https://en.wikipedia.org/wiki/Japanese_cruiser_Jints%C5%AB)
+[![jintsu_1925_at_kure](./references/jintsu_1925_at_kure.jpg)](https://en.wikipedia.org/wiki/Japanese_cruiser_Jints%C5%AB)
 
-Key events from the [record of movement](http://www.combinedfleet.com/jintsu_t.htm):
+Key events from the [record of movement](https://www.combinedfleet.com/jintsu_t.htm):
 
 * 8 December 1923: Launched at 0800 and named JINTSU.
 * October 1931: The Kure Type No. 2 Model 2 catapult, previously tested aboard KINU, is transferred to JINTSU. An Aichi E3A1 Type 90 Mod. 1 reconnaissance floatplane is embarked.
@@ -148,28 +148,28 @@ The final gallery shots:
     * Purchased from Yodobashi Shinjuku for ¥1,480 (Dec-2022).
 * Upgrades Series IJN Catapult Ocean Spirit No. H034 1:700
     * [on scalemates](https://www.scalemates.com/kits/ocean-spirit-h034-ijn-catapult--967904)
-    * [instructions](../../accessories/H034/assets/H034-instructions.jpg)
+    * [instructions](../../accessories/h034/assets/H034-instructions.jpg)
     * Purchased from JZ Hobby Store (aliexpress) for SG$5.94 (Jun-2024).
 * WWII Japanese Navy Fine Rail Set (0.1mm) Tetra Model Works No. SA-70016 1:700
     * [on scalemates](https://www.scalemates.com/kits/tetra-model-works-sa-70016-wwii-japanese-navy-fine-rail-set--1281563)
 * Sky Wave Series Equipment For Japanese Navy Ships-WW2 (Set 7) Pit-Road No. E12 1:700
     * [on scalemates](https://www.scalemates.com/kits/pit-road-e12-equipment-japanese-navy-ships-ww2-set-7--1245027)
-    * [instructions](../../accessories/E12/assets/E12-instructions.pdf)
+    * [instructions](../../accessories/e12/assets/E12-instructions.pdf)
     * Purchased from Yodobashi Akihabara for ¥1,028 (May-2024).
 * Upgrades Series Pullies for Signal Flag Strings Ocean Spirit No. H049 1:700
     * [on scalemates](https://www.scalemates.com/kits/ocean-spirit-h049-pullies-signal-flag-strings--967910)
-    * [instructions](../../accessories/H049/assets//H049-instructions.jpg)
+    * [instructions](../../accessories/h049/assets/H049-instructions.jpg)
     * Purchased from JZ Hobby Store (aliexpress) for SG$5.94 (Jun-2024).
 * Upgrades Series IJN Vessels Sail Beams & Propeller Cage Ocean Spirit No. H055 1:700
     * [on scalemates](https://www.scalemates.com/kits/ocean-spirit-h055-ijn-vessels-sail-beams-and-propeller-cage--967927)
-    * [instructions](../../accessories/H055/assets/H055-instructions.jpg)
+    * [instructions](../../accessories/h055/assets/H055-instructions.jpg)
     * Purchased from JZ Hobby Store (aliexpress) for SG$5.94 (Jun-2024).
 
 ### Research References
 
 * [Japanese cruiser Jintsū (神通)](https://en.wikipedia.org/wiki/Japanese_cruiser_Jints%C5%AB) - wikipedia
 * [神通 (軽巡洋艦)](https://ja.wikipedia.org/wiki/%E7%A5%9E%E9%80%9A_(%E8%BB%BD%E5%B7%A1%E6%B4%8B%E8%89%A6)) - ja.wikipedia
-* [IJN JINTSU: Tabular Record of Movement](http://www.combinedfleet.com/jintsu_t.htm)
+* [IJN JINTSU: Tabular Record of Movement](https://www.combinedfleet.com/jintsu_t.htm)
 * [Battle of Kolombangara](https://en.wikipedia.org/wiki/Battle_of_Kolombangara)
 * [Sendai class Cruisers (1923)](https://naval-encyclopedia.com/ww2/japan/sendai-class-cruisers.php)
 

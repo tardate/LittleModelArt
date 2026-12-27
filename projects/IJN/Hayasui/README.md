@@ -326,7 +326,7 @@ The background picture is not glued in, so it can be replaced:
     * Purchased from Hobby Mate ホビーメイト Osaka for ¥3,060 (Jan-2024).
 * Sky Wave Series Equipment For Japanese Navy Ships-WW2 (Set 7) Pit-Road No. E12 1:700
     * [on scalemates](https://www.scalemates.com/kits/pit-road-e12-equipment-japanese-navy-ships-ww2-set-7--1245027)
-    * [instructions](../../accessories/E12/assets/E12-instructions.pdf)
+    * [instructions](../../accessories/e12/assets/E12-instructions.pdf)
     * Purchased from Yodobashi Akihabara for ¥1,028 (May-2024)
     * used for: replacement Aichi E13A1 Type 0 Jake planes
 * Master Tools Handrails & Ladders for 1/700 model ship Trumpeter No. 06634 1:700
@@ -335,7 +335,7 @@ The background picture is not glued in, so it can be replaced:
     * used for: rails and replacement ladders
 * Upgrades Series Pullies for Signal Flag Strings Ocean Spirit No. H049 1:700
     * [on scalemates](https://www.scalemates.com/kits/ocean-spirit-h049-pullies-signal-flag-strings--967910)
-    * [instructions](../../accessories/H049/assets//H049-instructions.jpg)
+    * [instructions](../../accessories/h049/assets/H049-instructions.jpg)
     * Purchased from JZ Hobby Store (aliexpress) for SG$5.94 (Jun-2024)
     * used for: signal flag lines
 * ["DC5V USB Powered LED COB Strip Light with ON/OFF Switch Dimmable LED Tape High Density 320Leds Ribbon FOB Linear Light for Decor" (aliexpress seller listing)](https://www.aliexpress.com/item/1005003347111892.html)
