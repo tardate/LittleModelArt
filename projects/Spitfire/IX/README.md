@@ -19,11 +19,11 @@ The Air Ministry made the decision that Mk Vc airframes should be converted to t
 [Spitfire Mk.IX ICM No. 48061 1:48](https://www.scalemates.com/kits/icm-48061-spitfire-mkix--140999) is a 2001 tooling.
 I got it included as part of the 2021 diorama set [WWII RAF Airfield ICM No. DS4802 1:48](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442).
 
-[![box-art](../../raf/wwii-raf-airfield/assets/ds4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
+[![box-art](../../raf/wwii-raf-airfield/assets/DS4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
 
 The kit includes two schemes:
 
-* Royal Canadian Air Force - Aviation royale canadienne (1924-1968):
+* Royal Canadian Air Force - Aviation Royale Canadienne (1924-1968):
     * 144 Wing MK392/JE-J · Cdr. J. Johnson, 1944
 * Royal Air Force (1918-now):
     * No. 611 Sqn. BS435 FY-F H. Armstrong, 1942 · Biggin Hill / London

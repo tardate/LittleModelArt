@@ -84,7 +84,7 @@ so in this example, an LED is just directly connected between POWER+ and the LED
 
 ## Programming
 
-The ATtiny85 is programmed with the [TydiriumStrobe.ino](../tydiriumstrobe.ino) sketch.
+The ATtiny85 is programmed with the [TydiriumStrobe.ino](../TydiriumStrobe.ino) sketch.
 
 ## Credits and References
 

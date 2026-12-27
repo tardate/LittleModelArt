@@ -17,7 +17,7 @@ Extended, "pointed" wingtips were fitted to the Type C wings, increasing the win
 [Spitfire Mk.VII ICM No. 48062 1:48](https://www.scalemates.com/kits/icm-48062-spitfire-mk-vii--1316778) is a 2001 tooling.
 I got it included as part of the 2021 diorama set [WWII RAF Airfield ICM No. DS4802 1:48](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442).
 
-[![box-art](../../raf/wwii-raf-airfield/assets/ds4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
+[![box-art](../../raf/wwii-raf-airfield/assets/DS4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
 
 [![box-art](./assets/48062-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-48062-spitfire-mk-vii--1316778)
 

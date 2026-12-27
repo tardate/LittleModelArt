@@ -18,7 +18,7 @@ I got it included as part of the diorama set [WWII RAF Airfield ICM No. DS4802 1
 
 [![box-art](./assets/48081-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-48081-raf-pilots-and-ground-personnel--211639)
 
-[![box-art](../wwii-raf-airfield/assets/ds4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
+[![box-art](../wwii-raf-airfield/assets/DS4802-box-art.jpg?raw=true)](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
 
 ### Paint Scheme
 
@@ -163,7 +163,7 @@ I got it included as part of the diorama set [WWII RAF Airfield ICM No. DS4802 1
 * RAF Pilots and Ground Personnel (1939-1945) ICM No. 48081 1:48
     * [on scalemates](https://www.scalemates.com/kits/icm-48081-raf-pilots-and-ground-personnel--211639)
     * [on icm.com.ua](https://icm.com.ua/figure/raf-pilots-and-ground-personnel-1939-1945/)
-    * [instructions](./assets/48081-Instructions.pdf)
+    * [instructions](./assets/48081-instructions.pdf)
     * Purchased as part of DS4802
 * WWII RAF Airfield ICM No. DS4802 1:48
     * [on scalemates](https://www.scalemates.com/kits/icm-ds4802-wwii-raf-airfield--1346442)
