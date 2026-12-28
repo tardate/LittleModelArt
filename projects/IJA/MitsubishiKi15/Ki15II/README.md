@@ -57,14 +57,13 @@ I haven't found any actual references yet.
 The kit has 2 aircrew figures - which is great!
 Bad news is that they are not great molds, but probably good enough once hidden under the canopy.
 
-| Feature               | Color                | Recommended | Paint Used |
-|-----------------------|----------------------|-------------|------------|
-| cap, gloves, boots    | Mahogany             | H84         |            |
-| straps                | Khaki Green          | H80         |            |
-| face                  | Pale Brown           | H44         |            |
+| Feature               | Color                | Recommended | Paint Used             |
+|-----------------------|----------------------|-------------|------------------------|
+| cap, gloves, boots    | Mahogany             | H84         |                        |
+| straps                | Khaki Green          | H80         |                        |
+| face                  | Pale Brown           | H44         |                        |
 | overalls (Ki15)       | Khaki                | H81         | 70.921 English Uniform |
-| overalls (C5M)        | Red Brown            | H47         | n/a        |
-|                       |                      |             |            |
+| overalls (C5M)        | Red Brown            | H47         | n/a                    |
 
 ### Build Log
 

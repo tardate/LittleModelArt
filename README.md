@@ -1,6 +1,6 @@
-# 185 Little Model Art Projects
+# 186 Little Model Art Projects
 
-> Latest addition :sparkles: [Xmas Zee](./projects/Japan/XmasZee) - Merry Christmas! Spreading some cheer with a little Z-scale Rokuhan R45 roundy-roundy Christmas Cake.
+> Latest addition :sparkles: [Japanese Pilots in Cockpit (FPJ Model)](./projects/IJN/japanese-cockpit-pilots) - Review and prepare some 1:72 and 1:48 sets of IJA/IJN pilots from FPJ Model, to be used in various kits in-flight.
 
 Just my personal collection of scale modelling, miniatures, and art projects.
 

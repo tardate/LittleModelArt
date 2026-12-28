@@ -44,30 +44,30 @@ Navy not army, but after all the careful painting, not really visible through th
 
 ### Paint Scheme
 
-| Feature               | Color                | Recommended | Paint Used |
-|-----------------------|----------------------|-------------|------------|
-| interior              |                      |             | 70.924 Russian Uniform WWII           |
-| exterior              |                      |             | H-14 with matt yellow undercoat over Aqueous White Surfacer 1000      |
+| Feature               | Color                | Recommended | Paint Used                                                       |
+|-----------------------|----------------------|-------------|------------------------------------------------------------------|
+| interior              |                      |             | 70.924 Russian Uniform WWII                                      |
+| exterior              |                      |             | H-14 with matt yellow undercoat over Aqueous White Surfacer 1000 |
 
 ### Paint Scheme - Figures
 
 [Japanese Navy Airmen Set Hasegawa No. X72-16 1:72](https://www.scalemates.com/kits/hasegawa-x72-16-japanese-navy-airmen-set--1123725)
 
-| Feature                                         | Color                    | Recommended | Paint Used |
-|-------------------------------------------------|--------------------------|-------------|------------|
-| goggle frames                                   | Silver                   | C8/H8       |            |
-| goggle frames (alt)                             | Copper                   | C10/H10     |            |
-| goggle straps                                   | Sandy Brown              | C19/H66     |            |
-| webbing/life jacket                             | Dark Earth               | C22/H72     | 70.921 English Uniform |
-|                                                 | Flat Base                | C30/H40     |            |
-| helmet                                          | Red Brown                | C41/H47     |            |
-|                                                 | Mahogany                 | C42/H84     | 70.846 Mahogany Brown |
-| helmet inner                                    | Tan                      | C44/H27     |            |
-|                                                 | Flesh                    | C51/H44     |            |
-| scarf                                           | Flat White               | C62/H11     |            |
-| boots                                           | Semi gloss black         | C92         |            |
-|                                                 | Mitsubishi Cockpit Color | C126        |            |
-| flight suit and gloves                          |                          | C22/H72 (70%) + C42/H84 (30%) |            |
+| Feature                                         | Color                    | Recommended                   | Paint Used             |
+|-------------------------------------------------|--------------------------|-------------------------------|------------------------|
+| goggle frames                                   | Silver                   | C8/H8                         |                        |
+| goggle frames (alt)                             | Copper                   | C10/H10                       |                        |
+| goggle straps                                   | Sandy Brown              | C19/H66                       |                        |
+| webbing/life jacket                             | Dark Earth               | C22/H72                       | 70.921 English Uniform |
+|                                                 | Flat Base                | C30/H40                       |                        |
+| helmet                                          | Red Brown                | C41/H47                       |                        |
+|                                                 | Mahogany                 | C42/H84                       | 70.846 Mahogany Brown  |
+| helmet inner                                    | Tan                      | C44/H27                       |                        |
+|                                                 | Flesh                    | C51/H44                       |                        |
+| scarf                                           | Flat White               | C62/H11                       |                        |
+| boots                                           | Semi gloss black         | C92                           |                        |
+|                                                 | Mitsubishi Cockpit Color | C126                          |                        |
+| flight suit and gloves                          |                          | C22/H72 (70%) + C42/H84 (30%) |                        |
 
 ### Build Log
 
@@ -125,7 +125,7 @@ A quick base to simulate a dusty runway. Just some scrap styrofoam, plaster and 
 
 ![build05f](./assets/build05f.jpg?raw=true)
 
-The full effect of the propblur thundering along a dusty runway!
+The full effect of the prop blur thundering along a dusty runway!
 
 ![build05g](./assets/build05g.jpg?raw=true)
 
@@ -134,6 +134,7 @@ The full effect of the propblur thundering along a dusty runway!
 * [this project on scalemates](https://www.scalemates.com/profiles/mate.php?id=74137&p=projects&project=135291)
 * Mitsubishi Ki-46-II Dinah Trainer ARII No. 53016 1:72
     * [on scalemates](https://www.scalemates.com/kits/arii-53016-mitsubishi-ki-46-ii-dinah-trainer--371434)
+    * [instructions](./assets/53016-instructions.pdf)
 * Japanese Navy Airmen Set Hasegawa No. X72-16 1:72
     * [on scalemates](https://www.scalemates.com/kits/hasegawa-x72-16-japanese-navy-airmen-set--1123725)
 * 0.94" Off Hub PropBlur Blades
