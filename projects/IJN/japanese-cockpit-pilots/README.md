@@ -1,4 +1,4 @@
-# #xxx Japanese Pilots in Cockpit (FPJ Model)
+# #186 Japanese Pilots in Cockpit (FPJ Model)
 
 Review and prepare some 1:72 and 1:48 sets of IJA/IJN pilots from FPJ Model, to be used in various kits in-flight.
 

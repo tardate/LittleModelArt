@@ -1,4 +1,17 @@
 {
+    "/projects/ijn/japanese-cockpit-pilots/": {
+        "id": 186,
+        "title": "Japanese Pilots in Cockpit (FPJ Model)",
+        "summary": "Review and prepare some 1:72 and 1:48 sets of IJA/IJN pilots from FPJ Model, to be used in various kits in-flight.",
+        "tags": [
+            "Figures",
+            "Japan",
+            "IJA",
+            "IJN",
+            "1:72",
+            "1:48"
+        ]
+    },
     "/projects/japan/xmaszee/": {
         "id": 185,
         "title": "Xmas Zee",
