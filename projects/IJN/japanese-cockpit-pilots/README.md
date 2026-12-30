@@ -130,7 +130,6 @@ Either:
 
 ## Credits and References
 
-* [this project on scalemates](xxx)
 * Japanese pilots seated in cockpit 1:72
     * ["1/48 1/72 Scale Model Japanese Cockpit Pilot 6 Soldier Figures Unpainted Resin Doll Military Miniature Soldiers Collection" (aliexpress seller listing)](https://www.aliexpress.com/item/1005006220262721.html)
     * Purchased set of 6 from Frontline Collection Store for SG$16.43 (Sep-2024).
@@ -146,3 +145,13 @@ Either:
 * Japanese Naval Aviation Uniforms and Equipment 1937–45
     * <https://www.ospreypublishing.com/uk/japanese-naval-aviation-uniforms-and-equipment-193745-9781780966724/>
     * <https://www.goodreads.com/book/show/2568166-japanese-naval-aviation-uniforms-and-equipment-1937-45>
+
+### IJA
+
+A colorized World War II photograph of five Imperial Japanese Navy aviators posing in front of an airfield tent, commonly captioned as young naval air service pilots preparing for duty in the Pacific theater (circa 1941–1943). Key visible details include:
+
+* Flight gear: Olive-drab flight suits and jackets, padded life vests/flotation gear, parachute harnesses with quick-release buckles, and flight caps with goggles.
+* Insignia & attire: Arm/sleeve patches and a peaked officer-style cap with a white neck scarf on the standing aviator at right.
+* Setting: A sandy or dirt airfield with guy wires, a canvas tent, and a chalk/status board behind the standing crew.
+
+![ijn-pilots-1](references/ijn-pilots-1.jpg)
